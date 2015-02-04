@@ -12,3 +12,5 @@ e.g. `pi` ESC or `sqrt` ESC or `limit` ESC <<<
 Q>>> How do you grab a previous expression? <<<
 A>>> Ctrl+L then the expression label (#) at RHS <<<
 
+Q>>> How do you assign an expression to an identifier? <<<
+A>>> Use `:=` i.e. `linear := x^2 + 5` <<<
