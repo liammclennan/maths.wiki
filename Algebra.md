@@ -36,7 +36,7 @@ Same roots can be grouped together.
     `` \sqrt[n]{a}\sqrt[n]{b} `` <<<
 
 Q>>> Flattening roots. $$ \sqrt[m]{\sqrt[n]{a}} = ? $$ <<<
-A>>> $$ \sqrt[nm]{a} $$
+A>>> $$ \sqrt[nm]{a} $$ <<<
 
 Links
 ---
