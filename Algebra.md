@@ -8,6 +8,9 @@ Exponent distribution. Allowed due to commutativity of multiplication.
 Q>>> Exponent distribution. $$(x^y)^z = ?$$ <<<
 A>>> $$x^(yz)$$ <<<
 
+Q>>> Negative powers. $$ x^-n = ? $$ <<<
+A>>> $$ 1/(x^n) $$ <<<
+
 Links
 ---
 
