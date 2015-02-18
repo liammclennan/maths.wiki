@@ -13,15 +13,19 @@ Exponent distribution.
 
 <<<
 
-A>>> $$x^(yz)$$ <<<
+A>>> 
+
+    $$ x^(yz) $$ <<<
 
 Q>>> 
 
 Negative powers. 
 
-$$ x^-n = ? $$ <<<
+    $$ x^-n = ? $$ <<<
 
-A>>> $$ 1/(x^n) $$ <<<
+A>>> 
+
+    $$ 1/(x^n) $$ <<<
 
 Links
 ---
