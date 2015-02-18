@@ -5,8 +5,8 @@ Exponent distribution. Allowed due to commutativity of multiplication.
 
 `(x^y)^z = (x^y)(x^y)... = x^(y*z)`
 
-Q>>> <p>`(x^y)^z = ?`</p> <<<
-A>>> x^(y*z) <<<
+Q>>> <span>`(x^y)^z = ?`</span> <<<
+A>>> <span>`x^(y*z)`</span> <<<
 
 Links
 ---
