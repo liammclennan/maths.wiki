@@ -33,9 +33,9 @@ Q>>>
 
 Same roots can be grouped together.
 
-   $$ \sqrt[n]{ab} = ? <<< A>>>
+   $$ \sqrt[n]{ab} = ? $$ <<< A>>>
 
-    \sqrt[n]{a}\sqrt[n]{b} $$ <<<
+    $$ \sqrt[n]{a}\sqrt[n]{b} $$ <<<
 
 Links
 ---
