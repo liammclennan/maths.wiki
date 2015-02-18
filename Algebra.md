@@ -3,7 +3,7 @@ Rules
 
 Exponent distribution. Allowed due to commutativity of multiplication. 
 
-    `(x^y)^z = (x^y)(x^y)... = x^(y*z)`
+    `(x^y)^z = (x^y)(x^y)... = x^(y*z) `
 
 Q>>> 
 
@@ -15,7 +15,7 @@ Exponent distribution.
 
 A>>> 
 
-    $$ x^(yz) $$ <<<
+    $$ x^{yz} $$ <<<
 
 Q>>> 
 
@@ -31,9 +31,9 @@ Q>>>
 
 Same roots can be grouped together.
 
-    `` \sqrt[n]{ab} = ? `` <<< A>>>
+    $$ \sqrt[n]{ab} = ? $$ <<< A>>>
 
-    `` \sqrt[n]{a}\sqrt[n]{b} `` <<<
+    $$ \sqrt[n]{a}\sqrt[n]{b} $$ <<<
 
 Q>>> Flattening roots. $$ \sqrt[m]{\sqrt[n]{a}} = ? $$ <<<
 A>>> $$ \sqrt[nm]{a} $$ <<<
