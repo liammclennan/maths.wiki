@@ -5,8 +5,8 @@ Exponent distribution. Allowed due to commutativity of multiplication.
 
     `(x^y)^z = (x^y)(x^y)... = x^(y*z)`
 
-Q>>> <span>`(x^y)^z = ?`</span> <<<
-A>>> <span>`x^(y*z)`</span> <<<
+Q>>> <pre>`(x^y)^z = ?`</pre> <<<
+A>>> <pre>`x^(y*z)`</pre> <<<
 
 
 Q>>> What is the quadratic formula in AsciiMathML? <<<
