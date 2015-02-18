@@ -5,9 +5,14 @@ Exponent distribution. Allowed due to commutativity of multiplication.
 
     `(x^y)^z = (x^y)(x^y)... = x^(y*z)`
 
-Q>>> Exponent distribution. 
+Q>>> 
 
-    $$(x^y)^z = ?$$ <<<
+Exponent distribution. 
+
+    $$(x^y)^z = ?$$ 
+
+<<<
+
 A>>> $$x^(yz)$$ <<<
 
 Q>>> Negative powers. $$ x^-n = ? $$ <<<
