@@ -5,35 +5,16 @@ Exponent distribution. Allowed due to commutativity of multiplication.
 
     `(x^y)^z = (x^y)(x^y)... = x^(y*z) `
 
-Q>>> 
+Q>>> Exponent distribution. $$ (x^y)^z = ? $$ <<<
+A>>> $$ x^{yz} $$ <<<
 
-Exponent distribution. 
-
-    $$ (x^y)^z = ? $$ 
-
-<<<
-
-A>>> 
-
-    $$ x^{yz} $$ <<<
-
-Q>>> 
-
-Negative powers. 
-
-$$ x^{-n} = ? $$ <<<
-
+Q>>> Negative powers. $$ x^{-n} = ? $$ <<<
 A>>> $$ 1 \over {x^n} $$ <<<
 
 Q>>> $$ a^0 = ? $$ <<< A>>> $$ 1 $$ <<<
 
-Q>>>
-
-Same roots can be grouped together.
-
-    $$ \sqrt[n]{ab} = ? $$ <<< A>>>
-
-    $$ \sqrt[n]{a}\sqrt[n]{b} $$ <<<
+Q>>> Same roots can be grouped together. $$ \sqrt[n]{ab} = ? $$ <<< 
+A>>> $$ \sqrt[n]{a}\sqrt[n]{b} $$ <<<
 
 Q>>> Flattening roots. $$ \sqrt[m]{\sqrt[n]{a}} = ? $$ <<<
 A>>> $$ \sqrt[nm]{a} $$ <<<
