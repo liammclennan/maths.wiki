@@ -11,8 +11,8 @@ Find x and y such that `xy = ac` and `x + y = b`. If c is negative then x or y m
 
     a^2 - b^2 = (a - b)(a + b)
 
-Q>>> $$ a^2 - b^2 = ? $$ <<<
-A>>> $$ a^2 - b^2 = (a - b)(a + b) $$ <<<
+<div style="display:none;">Q>>> $$ a^2 - b^2 = ? $$ <<<
+A>>> $$ a^2 - b^2 = (a - b)(a + b) $$ <<<</div>
 
 #### Perfect squares
 
