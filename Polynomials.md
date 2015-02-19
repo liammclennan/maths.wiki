@@ -9,10 +9,10 @@ Find x and y such that `xy = ac` and `x + y = b`. If c is negative then x or y m
 
 Difference of 2 squares
 
-    a^2 - b^2 = (A - B)(A + B)
+    a^2 - b^2 = (a - b)(a + b)
 
 Q>>> $$ a^2 - b^2 = ? $$ <<<
-A>>> $$ a^2 - b^2 = (A - B)(A + B) $$ <<<
+A>>> $$ a^2 - b^2 = (a - b)(a + b) $$ <<<
  
 ### Factoring 3rd degree polynomials
 
