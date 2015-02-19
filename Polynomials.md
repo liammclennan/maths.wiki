@@ -7,3 +7,10 @@ Factoring
 
 Find x and y such that `xy = ac` and `x + y = b`. If c is negative then x or y must be negative. 
 
+### Factoring 3rd degree polynomials
+
+Factor by grouping. Group into two expressions. Extract common factors from each group. Try to make remaining expressions match. 
+
+### Factoring 4th degree polynomials
+
+https://www.khanacademy.org/math/algebra2/polynomial_and_rational/factoring-higher-deg-polynomials/v/factoring-special-products-2
