@@ -19,6 +19,12 @@ A>>> $$ \sqrt[n]{a}\sqrt[n]{b} $$ <<<
 Q>>> Flattening roots. $$ \sqrt[m]{\sqrt[n]{a}} = ? $$ <<<
 A>>> $$ \sqrt[nm]{a} $$ <<<
 
+Q>>> Radicals. Simplify $$ \sqrt200 $$ <<<
+A>>> 
+$$ \sqrt200 = \sqrt25\sqrt4 $$
+$$ = 5 * 2 * \sqrt2 $$ <<<
+
+
 Links
 ---
 
