@@ -21,7 +21,8 @@ A>>> $$ \sqrt[nm]{a} $$ <<<
 
 Q>>> Radicals. Simplify $$ \sqrt200 $$ <<<
 A>>> 
-$$ \sqrt200 = \sqrt25\sqrt4 $$
+$$ \sqrt200 = \sqrt25\sqrt4\sqrt2 $$
+
 $$ = 5 * 2 * \sqrt2 $$ <<<
 
 
