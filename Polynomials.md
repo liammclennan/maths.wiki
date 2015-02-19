@@ -15,26 +15,30 @@ Find x and y such that `xy = ac` and `x + y = b`. If c is negative then x or y m
 Q>>> $$ a^2 - b^2 = ? $$ <<<
 A>>> $$ a^2 - b^2 = (a - b)(a + b) $$ <<<
 </script>
+
 #### Perfect squares
 
     a^2 + 2ab + b^2 = (a + b)^2
     a^2 - 2ab + b^2 = (a - b)^2
 
+<script>
 Q>>> $$ (a + b)^2 = ? $$ <<<
 A>>> $$ (a + b)^2 = a^2 + 2ab + b^2 $$ <<<
 Q>>> $$ (a - b)^2 = ? $$ <<<
 A>>> $$ (a - b)^2 = a^2 - 2ab + b^2 $$ <<<
+</script>
 
 #### Perfect cubes
 
     a^3 + b^3 = (a + b)(a^2 - ab + b^2)
     a^3 - b^3 = (a - b)(a^2 + ab + b^2)
 
+<script>
 Q>>> $$ a^3 + b^3 = ? $$ <<<
 A>>> $$ a^3 + b^3 = (a + b)(a^2 - ab + b^2) $$ <<<
 Q>>> $$ a^3 - b^3 = ? $$ <<<
 A>>> $$ a^3 - b^3 = (a - b)(a^2 + ab + b^2) $$ <<<
-
+</script>
  
 ### Factoring 3rd degree polynomials
 
