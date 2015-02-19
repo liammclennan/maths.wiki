@@ -7,14 +7,14 @@ Factoring
 
 Find x and y such that `xy = ac` and `x + y = b`. If c is negative then x or y must be negative. 
 
-Difference of 2 squares
+#### Difference of 2 squares
 
     a^2 - b^2 = (a - b)(a + b)
 
 Q>>> $$ a^2 - b^2 = ? $$ <<<
 A>>> $$ a^2 - b^2 = (a - b)(a + b) $$ <<<
 
-Perfect squares
+#### Perfect squares
 
     a^2 + 2ab + b^2 = (a + b)^2
     a^2 - 2ab + b^2 = (a - b)^2
@@ -23,6 +23,17 @@ Q>>> $$ (a + b)^2 = ? $$ <<<
 A>>> $$ (a + b)^2 = a^2 + 2ab + b^2 $$ <<<
 Q>>> $$ (a - b)^2 = ? $$ <<<
 A>>> $$ (a - b)^2 = a^2 - 2ab + b^2 $$ <<<
+
+#### Perfect cubes
+
+    a^3 + b^3 = (a + b)(a^2 - ab + b^2)
+    a^3 - b^3 = (a - b)(a^2 + ab + b^2)
+
+Q>>> $$ a^3 + b^3 = ? $$ <<<
+A>>> $$ a^3 + b^3 = (a + b)(a^2 - ab + b^2) $$ <<<
+Q>>> $$ a^3 - b^3 = ? $$ <<<
+A>>> $$ a^3 - b^3 = (a - b)(a^2 + ab + b^2) $$ <<<
+
  
 ### Factoring 3rd degree polynomials
 
