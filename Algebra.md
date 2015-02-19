@@ -16,6 +16,9 @@ Q>>> $$ a^0 = ? $$ <<< A>>> $$ 1 $$ <<<
 Q>>> Same roots can be grouped together. $$ \sqrt[n]{ab} = ? $$ <<< 
 A>>> $$ \sqrt[n]{a}\sqrt[n]{b} $$ <<<
 
+Q>>> Grouping exponents. $$ a^{3}a^{2} = $$ <<<
+A>>> $$ a^{3}a^{2} = a^5 $$ <<<
+
 Q>>> Flattening roots. $$ \sqrt[m]{\sqrt[n]{a}} = ? $$ <<<
 A>>> $$ \sqrt[nm]{a} $$ <<<
 
