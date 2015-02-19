@@ -7,6 +7,13 @@ Factoring
 
 Find x and y such that `xy = ac` and `x + y = b`. If c is negative then x or y must be negative. 
 
+Difference of 2 squares
+
+    a^2 - b^2 = (A - B)(A + B)
+
+Q>>> $$ a^2 - b^2 = ? $$ <<<
+A>>> $$ a^2 - b^2 = (A - B)(A + B) $$ <<<
+ 
 ### Factoring 3rd degree polynomials
 
 Factor by grouping. Group into two expressions. Extract common factors from each group. Try to make remaining expressions match. 
