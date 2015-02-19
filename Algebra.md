@@ -1,4 +1,4 @@
-[Algebra/Polynomials](Algebra/Polynomials)
+[Polynomials](Polynomials)
 
 Rules
 ----
