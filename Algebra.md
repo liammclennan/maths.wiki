@@ -1,3 +1,5 @@
+[Algebra/Polynomials](Algebra/Polynomials)
+
 Rules
 ----
 
