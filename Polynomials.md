@@ -13,6 +13,16 @@ Difference of 2 squares
 
 Q>>> $$ a^2 - b^2 = ? $$ <<<
 A>>> $$ a^2 - b^2 = (a - b)(a + b) $$ <<<
+
+Perfect squares
+
+    a^2 + 2ab + b^2 = (a + b)^2
+    a^2 - 2ab + b^2 = (a - b)^2
+
+Q>>> $$ (a + b)^2 = ? $$ <<<
+A>>> $$ (a + b)^2 = a^2 + 2ab + b^2 $$ <<<
+Q>>> $$ (a - b)^2 = ? $$ <<<
+A>>> $$ (a - b)^2 = a^2 - 2ab + b^2 $$ <<<
  
 ### Factoring 3rd degree polynomials
 
