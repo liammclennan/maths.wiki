@@ -8,14 +8,14 @@ Arithmetic Laws
     a + b = b + a
     ab = ba
 
-<script>
+
 Q>>> Commutivity of addition $$ a + b = ? $$ >>>
 A>>> $$ a + b = b + a $$ <<<
 Q>>> Commutivity of multiplication $$ ab = ? $$ >>>
 A>>> $$ ab = ba $$ <<<
 Q>>> Commutative Law. Which arithmetic operations are commutative? <<<
 A>>> Addition and multiplication. <<<
-</script>
+
 
 ### Associative Law
 
