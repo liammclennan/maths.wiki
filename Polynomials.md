@@ -47,3 +47,13 @@ Factor by grouping. Group into two expressions. Extract common factors from each
 ### Factoring 4th degree polynomials
 
 https://www.khanacademy.org/math/algebra2/polynomial_and_rational/factoring-higher-deg-polynomials/v/factoring-special-products-2
+
+Theorems
+------
+
+### Remainder Theorem
+
+http://www.mathsisfun.com/algebra/polynomials-remainder-factor.html
+
+   f(x) / (x - c) = q(x) + r 
+   r = f(c)
