@@ -1,3 +1,6 @@
+[Polynomial division](http://www.maplesoft.com/support/help/Maple/view.aspx?path=Task/QuoAndRemOfPolynomialDivision)
+
+<script>
 Q>>> What is the tool to execute selected expressions? <<<
 A>>> The `!` button <<<
 
@@ -14,3 +17,4 @@ A>>> Ctrl+L then the expression label (#) at RHS <<<
 
 Q>>> How do you assign an expression to an identifier? <<<
 A>>> Use `:=` i.e. `linear := x^2 + 5` <<<
+</script>
