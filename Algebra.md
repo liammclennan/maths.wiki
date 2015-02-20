@@ -49,6 +49,7 @@ Exponent distribution. Allowed due to commutativity of multiplication.
 
     `(x^y)^z = (x^y)(x^y)... = x^(y*z) `
 
+<script>
 Q>>> Exponent distribution. $$ (x^y)^z = ? $$ <<<
 A>>> $$ x^{yz} $$ <<<
 
@@ -75,7 +76,7 @@ $$ \sqrt200 = \sqrt25\sqrt4\sqrt2 $$
 $$ = 5 * 2 * \sqrt2 $$ 
 
 $$ = 10\sqrt2 $$ <<<
-
+</script>
 
 Links
 ---
