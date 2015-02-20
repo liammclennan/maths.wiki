@@ -55,5 +55,5 @@ Theorems
 
 http://www.mathsisfun.com/algebra/polynomials-remainder-factor.html
 
-   f(x) / (x - c) = q(x) + r 
-   r = f(c)
+    f(x) / (x - c) = q(x) + r 
+    r = f(c)
