@@ -57,3 +57,9 @@ http://www.mathsisfun.com/algebra/polynomials-remainder-factor.html
 
     f(x) / (x - c) = q(x) + r 
     r = f(c)
+
+### Factor Theorem
+
+   if f(c) = 0 then x - c is a factor of f
+
+This happens because (from the remainder theorem) `f(c) = 0` means the `f(x) / (x-c) = q(x) (remainder = 0)`.
