@@ -1,3 +1,24 @@
+Quadratics
+----
+
+A quadratic is a degree 2 polynomial. To solve express as an equation = 0
+
+    ax^2 + bx + c = 0
+
+factor to `(x + z)(x + y) = 0` and observe that either `(x + z) = 0` or `(x + y) = 0` and, therefore, `x = -z` or `x = -y`. Alternatively, apply the quadratic formula:
+
+    x = (-b +/- sqrt(b^2 - 4ac)) / 2a
+
+### The Discriminant
+
+The radical part of the quadratic formula `b^2 - 4ac` is called the **discriminant**. It determines how many solutions (roots) the equation has. 
+
+    if > 0 -> the equation has two real roots
+    if = 0 -> the equation has one real root
+    if < 0 -> the equation has no real roots. 
+
+Quadratic equations with no real roots cannot be factored and are called **irreducable**. 
+
 Factoring
 ----
 
