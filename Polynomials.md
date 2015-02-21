@@ -19,6 +19,12 @@ The radical part of the quadratic formula `b^2 - 4ac` is called the **discrimina
 
 Quadratic equations with no real roots cannot be factored and are called **irreducable**. 
 
+Q>>> How many roots does the following equation have? $$ x^2 + x + 2 $$ <<<
+A>>> $$ b^2 - 4ac = 1 - 4*2 = -7 $$ since $$ -7 < 0 therefore the equation has no real roots $$ <<<
+
+Q>>> How many roots does the following equation have? $$ 5x^2 + 3x - 3 $$ <<<
+A>>> $$ b^2 - 4ac = 9 - 4 * 5 * -3 = 69 and 69 > 0 $$ therefore the equation has 2 real roots. <<< 
+
 Factoring
 ----
 
