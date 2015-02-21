@@ -1,5 +1,7 @@
 [Polynomials](Polynomials)
 
+[Radicals](Radicals)
+
 Arithmetic Laws
 -----
 
@@ -24,14 +26,14 @@ A>>> Addition and multiplication. <<<
 
 <script>
 Q>>> Associativity means <<<
-A>>> The order of adjacent operation is not significant. i.e. 
+A>>> The order of adjacent operation is not significant. i.e.
 $$ (a + b) + c = a + (b + c) $$
 $$ (ab)c = a(bc) $$
 <<<
 Q>>> Associative Law. Which arithmetic operations are associative? <<<
 A>>> Addition and multiplication. <<<
 </script>
-    
+
 ### Distributive Law
 
     a(b + c) = ab + ac
@@ -45,7 +47,7 @@ A>>> $$ a(b + c) = ab + ac $$ <<<
 Rules
 ----
 
-Exponent distribution. Allowed due to commutativity of multiplication. 
+Exponent distribution. Allowed due to commutativity of multiplication.
 
     `(x^y)^z = (x^y)(x^y)... = x^(y*z) `
 
@@ -58,11 +60,11 @@ A>>> $$ 1 \over {x^n} $$ <<<
 
 Q>>> $$ a^0 = ? $$ <<< A>>> $$ 1 $$ <<<
 
-Q>>> Same roots can be grouped together. $$ \sqrt[n]{ab} = ? $$ <<< 
+Q>>> Same roots can be grouped together. $$ \sqrt[n]{ab} = ? $$ <<<
 A>>> $$ \sqrt[n]{a}\sqrt[n]{b} $$ <<<
 
 Q>>> Grouping exponents. $$ a^{3}a^{2} = $$ <<<
-A>>> $$ a^{3}a^{2} = a^5 $$ 
+A>>> $$ a^{3}a^{2} = a^5 $$
 
 i.e. $$ a^{m}a^{n} = a^{m+n} $$ <<<
 
@@ -70,10 +72,10 @@ Q>>> Flattening roots. $$ \sqrt[m]{\sqrt[n]{a}} = ? $$ <<<
 A>>> $$ \sqrt[nm]{a} $$ <<<
 
 Q>>> Radicals. Simplify $$ \sqrt200 $$ <<<
-A>>> 
+A>>>
 $$ \sqrt200 = \sqrt25\sqrt4\sqrt2 $$
 
-$$ = 5 * 2 * \sqrt2 $$ 
+$$ = 5 * 2 * \sqrt2 $$
 
 $$ = 10\sqrt2 $$ <<<
 </script>
