@@ -1,0 +1,3 @@
+Properties
+
+    |ab| = |a||b|
