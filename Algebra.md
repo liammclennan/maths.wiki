@@ -1,3 +1,5 @@
+[Inequalities](Inequalities)
+
 [Polynomials](Polynomials)
 
 [Radicals](Radicals)
