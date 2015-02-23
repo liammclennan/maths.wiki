@@ -1,6 +1,3 @@
-Arithmetic Laws
------
-
 ### Commutative Law
 
     a + b = b + a
