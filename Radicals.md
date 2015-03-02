@@ -1,3 +1,8 @@
+$$ \sqrt{ab} = \sqrt{a}\sqrt{b} $$
+$$ \frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}} $$
+$$ \sqrt[n]{a} = a^{1/n} $$
+$$ \sqrt[m]{\sqrt[n]{b}} = \sqrt[mn]b $$
+
 Radicals
 ---
 
