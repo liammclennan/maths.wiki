@@ -1,6 +1,12 @@
 [Algebra](Algebra)
 
+[Calculus](Calculus)
+
+[Geometry](Geometry)
+
 [Maple](maple)
+
+[NumberTheory](NumberTheory)
 
 Links
 ---
