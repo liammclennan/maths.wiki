@@ -18,7 +18,7 @@ http://www.mathsisfun.com/algebra/binomial-theorem.html
 
 <img src="img/binomialtheorem.gif"/>
 
-The coefficients can also be derived from **Pascal's Triangle**. 
+The coefficients can also be derived from **Pascal's Triangle**.
 
 Quadratics
 ----
@@ -114,3 +114,10 @@ http://www.mathsisfun.com/algebra/polynomials-remainder-factor.html
    if f(c) = 0 then x - c is a factor of f
 
 This happens because (from the remainder theorem) `f(c) = 0` means the `f(x) / (x-c) = q(x) (remainder = 0)`.
+
+Rational Functions
+----
+
+Ratios of polynomials. e.g.
+
+    p(x) / q(x)
