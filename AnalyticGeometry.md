@@ -40,3 +40,14 @@ If all powers are even, then the function is even.
 If all powers are odd, then the function is odd.
 
 If there is a mixture of odd and even powers then we have to test by substitution.
+
+Shifting and Scaling Graphs
+----
+
+`f(x) + a` shifts the graph up by `a`.
+
+`f(x + a)` shifts **left** by `a`.
+
+`af(x)` scales by `a` i.e. every y value is multiplied by `a`.
+
+`f(ax)` scales by `1/a`.

@@ -38,6 +38,12 @@ Identities
     sin (a+-b) = sin a cos b +- sin b cos a
     cos (a+-b) = cos a cos b -+ sin b sin a (note sign is flipped)
 
+### Negative Angles
+
+    cos -θ = cos θ
+    sin -θ = - sin θ
+    tan -θ = - tan θ
+
 Simplifying Trig Expressions
 -----
 

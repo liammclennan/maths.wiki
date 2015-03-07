@@ -8,6 +8,8 @@
 
 [NumberTheory](NumberTheory)
 
+[Statistics](Statistics)
+
 Links
 ---
 
