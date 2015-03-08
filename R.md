@@ -65,3 +65,7 @@ Create vectors with the `c()` function.
 Retrieve non-sequential rows:
 
     students[c(1,3,5,7,9),]
+
+### Sorting
+
+    sort(v, descending = FALSE)

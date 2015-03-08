@@ -41,4 +41,72 @@ Graphical or tabular (e.g. frequency table shows counts of category frequencies)
 
 For qualitative data use a pie chart or bar chart.
 
-For quantitative data use a histogram or box plot. Histogram is only good for continuous data.  
+For quantitative data use a histogram or box plot. Histogram is only good for continuous data.
+
+### Bivariate Data
+
+Use a scatterplot. Shows the relationship between two quantitative variables. Put the independent variable on the x axis and the dependent variable on the y axis.
+
+Measures of central location
+----
+
+### Mean.
+
+<img src="img/average.gif"/>
+
+    \bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i
+
+### Median
+
+The middle value. For an odd-numbered collection take middle value. For an even numbered collection take the average of the two middle values.
+
+### Mode
+
+The value that occurs the most times. Important for qualitative data.
+
+### Standard Deviation
+
+A measure of dispersion of a set of data values. Represented by lower case sigma (σ) or s.
+
+The square root of the sum of the squared difference of each item from the mean.
+
+http://en.wikipedia.org/wiki/Standard_deviation#Basic_examples
+
+### Sample Variance
+
+Written `s^2`. The sum or the squared differences of each item from the mean. The standard deviation squared.
+
+### Inter quartile range
+
+The 75th percentile - the 25th percentile.
+
+    IQR = Q_{3} - Q_{1}
+
+### Range
+
+Largest observation - smallest observation.
+
+### Coefficient of variation
+
+CV.
+
+<img src="http://latex.codecogs.com/gif.latex?\frac{s}{\bar{x}}" title="\frac{s}{\bar{x}}" />
+
+*\frac{s}{\bar{x}}*
+
+Skewness
+-----
+
+Data is skewed to the extent that the mean and median differ. Non-skewed data is called **symmetric**.
+
+### Skewed to the right
+
+The mean is greater than the median. The  bulge is on the left.
+
+### Skewed to the left
+
+The mean < median. The bulge is on the right.
+
+
+
+
