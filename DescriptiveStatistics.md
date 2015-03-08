@@ -90,7 +90,7 @@ Largest observation - smallest observation.
 
 CV.
 
-<img src="http://latex.codecogs.com/gif.latex?\frac{s}{\bar{x}}" title="\frac{s}{\bar{x}}" />
+<img src="http://latex.codecogs.com/gif.latex?%5Cfrac%7Bs%7D%7B%5Cbar%7Bx%7D%7D" />
 
 *\frac{s}{\bar{x}}*
 
