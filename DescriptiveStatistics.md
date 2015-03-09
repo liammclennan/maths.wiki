@@ -70,11 +70,17 @@ A measure of dispersion of a set of data values. Represented by lower case sigma
 
 The square root of the sum of the squared difference of each item from the mean.
 
+
+
 http://en.wikipedia.org/wiki/Standard_deviation#Basic_examples
 
 ### Sample Variance
 
 Written `s^2`. The sum or the squared differences of each item from the mean. The standard deviation squared.
+
+<img src="http://latex.codecogs.com/gif.latex?s%5E2%20%3D%20%5Cfrac%7B1%7D%7Bn-1%7D%5Csum_%7Bi%3D1%7D%5En%20%28x_i%20-%20%5Cbar%7Bx%7D%29%5E2"/>
+
+    s^2 = \frac{1}{n-1}\sum_{i=1}^n (x_i - \bar{x})^2
 
 ### Inter quartile range
 
@@ -92,7 +98,7 @@ CV.
 
 <img src="http://latex.codecogs.com/gif.latex?%5Cfrac%7Bs%7D%7B%5Cbar%7Bx%7D%7D" />
 
-*\frac{s}{\bar{x}}*
+    \frac{s}{\bar{x}}
 
 Skewness
 -----
