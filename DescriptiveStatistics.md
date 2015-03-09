@@ -66,9 +66,9 @@ The value that occurs the most times. Important for qualitative data.
 
 ### Standard Deviation
 
-A measure of dispersion of a set of data values. Represented by lower case sigma (σ) or s.
+A measure of dispersion of a set of data values. Represented by lower case sigma (σ) for populations and s for samples.
 
-The square root of the sum of the squared difference of each item from the mean.
+The square root of the sum of the squared difference of each item from the mean divided by `n` (for population) or `n-1` (for sample).
 
 
 
@@ -76,7 +76,7 @@ http://en.wikipedia.org/wiki/Standard_deviation#Basic_examples
 
 ### Sample Variance
 
-Written `s^2`. The sum or the squared differences of each item from the mean. The standard deviation squared.
+Written `s^2`. The sum or the squared differences of each item from the mean, divided by `n` (for population) or `n-1` (for sample). The standard deviation squared.
 
 <img src="http://latex.codecogs.com/gif.latex?s%5E2%20%3D%20%5Cfrac%7B1%7D%7Bn-1%7D%5Csum_%7Bi%3D1%7D%5En%20%28x_i%20-%20%5Cbar%7Bx%7D%29%5E2"/>
 
