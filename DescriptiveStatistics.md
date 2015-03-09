@@ -82,6 +82,14 @@ Written `s^2`. The sum or the squared differences of each item from the mean, di
 
     s^2 = \frac{1}{n-1}\sum_{i=1}^n (x_i - \bar{x})^2
 
+### Standard error of the mean
+
+A convention that informs the reader how variable the the observed mean is as an estimate of the true mean.
+
+<img src="http://latex.codecogs.com/gif.latex?SE_{\bar{x}}&space;=&space;\frac{s}{\sqrt{n}}" />
+
+    SE_{\bar{x}} = \frac{s}{\sqrt{n}}
+
 ### Inter quartile range
 
 The 75th percentile - the 25th percentile.
@@ -112,7 +120,3 @@ The mean is greater than the median. The  bulge is on the left.
 ### Skewed to the left
 
 The mean < median. The bulge is on the right.
-
-
-
-
