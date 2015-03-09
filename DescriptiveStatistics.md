@@ -66,15 +66,15 @@ The value that occurs the most times. Important for qualitative data.
 
 ### Standard Deviation
 
-A measure of dispersion of a set of data values. Represented by lower case sigma (σ) or s.
+A measure of dispersion of a set of data values. Represented by lower case sigma (σ) for populations and s for samples.
 
-The square root of the sum of the squared difference of each item from the mean.
+The square root of the sum of the squared difference of each item from the mean divided by `n` (for population) or `n-1` (for sample).
 
 http://en.wikipedia.org/wiki/Standard_deviation#Basic_examples
 
 ### Sample Variance
 
-Written `s^2`. The sum or the squared differences of each item from the mean. The standard deviation squared.
+Written `s^2`. The sum or the squared differences of each item from the mean, divided by `n` (for population) or `n-1` (for sample). The standard deviation squared.
 
 ### Inter quartile range
 
