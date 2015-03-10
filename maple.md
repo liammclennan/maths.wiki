@@ -25,9 +25,33 @@ Useful functions
 
 `fsolve(eqn,r);` - solve numerically (to decimal approximation)
 
+`fsolve(eqn,r=-1..10)` - solve in the range -1..10
+-
 `expand((x+1)^2)` - `x^2 + 2x + 1`
 
 `factor(x^2 + 2x + 1)` - `(x+1)^2`
+
+Plotting Functions
+---
+
+Use `plot`.
+
+    plot(x->x^2)
+    plot([f(x), g(x)], x = -2 .. 2, y = 0 .. 30, color = [green, red])
+
+When plotting multiple functions without specifying colours, Maple uses the sequence: `red, blue, green`.
+
+Anonymous functions can be plotted, but they have to be applied to be able to specify a range.
+
+    plot([(x->x^2)(x),(x->(x-1)^2)(x)], x=-2..2)
+
+Animation
+----
+
+First load the `plots` package `with(plots);`.
+
+    animate((proc (x) options operator, arrow; k*sin(x) end proc)(x), x = -10 .. 20, k = 1 .. 4)
+
 
 <script>
 Q>>> What is the tool to execute selected expressions? <<<

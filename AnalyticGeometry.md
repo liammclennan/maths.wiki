@@ -25,6 +25,11 @@ Even function is symmetrical about the y axis.
 
 e.g. `x^2`
 
+<script>
+Q>>> Is $$ f(x) = |x| $$ an odd function or an even function? <<<
+A>>> $$ f(-x) = f(x) $$ therefore $$ f(x) = |x| $$ is an even function. <<<
+</script>
+
 ### Odd Functions
 
 Odd functions are symmetrical about the origin (180 degree rotational symmetry).
@@ -33,21 +38,48 @@ Odd functions are symmetrical about the origin (180 degree rotational symmetry).
 
 e.g. `x^3`
 
+<script>
+Q>>> Is $$ f(x) = x^3 $$ and odd function or an even function? <<<
+A>>> $$ f(-x) = -f(x) $$ therefore $$ f(x) = x^3 $$ is an odd function. <<<
+</script>
+
 To test for odd/even functions substitute `-x` for `x` (ie solve `f(-x)`) to `-f(x)` (odd) or `f(x)` (even).  
 
 If all powers are even, then the function is even.
 
+<script>
+Q>>> Is $$ f(x) = 4x^4 + 3x^2 + 17 $$ an odd function or an even function? <<<
+A>>> All the powers are even, therefore $$ f(x) = 4x^4 + 3x^2 + 17 $$ is an even function. <<<
+</script>
+
 If all powers are odd, then the function is odd.
+
+<script>
+Q>>> Is $$ f(x) = 4x^5 + 3x^3 + 5x + 17 $$ an odd function or an even function? <<<
+A>>> All the powers are even, therefore $$ f(x) = 4x^5 + 3x^3 + 5x + 17 $$ is an odd function. <<<
+</script>
 
 If there is a mixture of odd and even powers then we have to test by substitution.
 
 Shifting and Scaling Graphs
 ----
 
+### Translations (shifts)
+
 `f(x) + a` shifts the graph up by `a`.
 
 `f(x + a)` shifts **left** by `a`.
 
-`af(x)` scales by `a` i.e. every y value is multiplied by `a`.
+### Stretching
 
-`f(ax)` scales by `1/a`.
+`af(x)` scales vertically by `a` i.e. every y value is multiplied by `a`.
+
+`f(ax)` scales horizontally by `1/a`.
+
+
+
+### Reflection
+
+The graph of `-f(x)` is the graph of `f(x)` reflected about the x-axis, because every point `(x,y)` becomes `(x,-y)`.
+
+The graph of `f(-x)` is the graph of `f(x)` reflected about the y-axis.
