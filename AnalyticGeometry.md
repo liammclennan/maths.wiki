@@ -70,6 +70,11 @@ Shifting and Scaling Graphs
 
 `f(x + a)` shifts **left** by `a`.
 
+<script>
+Q>>> What is the relationship between the graphs of $$ f(x) = (x)^3 $$ and $$ f(x) = (x + 7)^3 $$? <<<
+A>>> $$ f(x) = (x + 7)^3 $$ is $$ f(x) = (x)^3 $$ shifted left by 7. <<<
+</script>
+
 ### Stretching
 
 `af(x)` scales vertically by `a` i.e. every y value is multiplied by `a`.
