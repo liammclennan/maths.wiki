@@ -54,13 +54,13 @@ First load the `plots` package `with(plots);`.
 
 
 <script>
-Q>>> What is the tool to execute selected expressions? <<<
+Q>>> (Maple) What is the tool to execute selected expressions? <<<
 A>>> The `!` button <<<
 
-Q>>> What is the tool to execute all expressions in a document? <<<
+Q>>> (Maple) What is the tool to execute all expressions in a document? <<<
 A>>> The `!!!` button <<<
 
-Q>>> How does one enter a symbol? <<<
+Q>>> (Maple) How does one enter a symbol? <<<
 A>>> Select the symbol from the palette or start typing its name then press ESC
 
 e.g. `pi` ESC or `sqrt` ESC or `limit` ESC <<<
