@@ -79,12 +79,27 @@ A>>> $$ f(x) = (x + 7)^3 $$ is $$ f(x) = (x)^3 $$ shifted left by 7. <<<
 
 `af(x)` scales vertically by `a` i.e. every y value is multiplied by `a`.
 
+<script>
+Q>>> What is the relationship between the graphs of $$ f(x) = x^2 $$ and $$ f(x) = 2x^2 $$? <<<
+A>>> $$ f(x) = 2x^2 $$ is $$ f(x) = x^2 $$ scaled vertically (every y value doubled).<<<
+</script>
+
 `f(ax)` scales horizontally by `1/a`.
 
-
+<script>
+Q>>> What is the relationship between the graphs of $$ f(x) = x^2 $$ and $$ f(x) = (2x)^2 $$? <<<
+A>>> $$ f(x) = (2x)^2 $$ is $$ f(x) = x^2 $$ scaled horizontally by $$ 1/2 $$.
+<img src="x2-2x2-(2x)2.png" /><br/>
+$$ x^2, 2x^2, (2x)^2 $$<<<
+</script>
 
 ### Reflection
 
 The graph of `-f(x)` is the graph of `f(x)` reflected about the x-axis, because every point `(x,y)` becomes `(x,-y)`.
+
+<script>
+Q>>> What is the relationship between the graphs of $$ f(x) = x^2 $$ and $$ f(x) = -x^2 $$? <<<
+A>>> $$ f(x) = -x^2 $$ is $$ f(x) = x^2 $$ reflected about the x-axis. <<<
+</script>
 
 The graph of `f(-x)` is the graph of `f(x)` reflected about the y-axis.
