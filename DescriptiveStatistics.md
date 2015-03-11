@@ -70,8 +70,6 @@ A measure of dispersion of a set of data values. Represented by lower case sigma
 
 The square root of the sum of the squared difference of each item from the mean divided by `n` (for population) or `n-1` (for sample).
 
-
-
 http://en.wikipedia.org/wiki/Standard_deviation#Basic_examples
 
 ### Sample Variance
@@ -82,13 +80,23 @@ Written `s^2`. The sum or the squared differences of each item from the mean, di
 
     s^2 = \frac{1}{n-1}\sum_{i=1}^n (x_i - \bar{x})^2
 
+<script>
+Q>>> What is the formula for sample variance? <<<
+A>>> $$ SampleVariance = s^2 = \frac{1}{n-1}\sum_{i=1}^n (x_i - \bar{x})^2 $$
+</script>
+
 ### Standard error of the mean
 
-A convention that informs the reader how variable the the observed mean is as an estimate of the true mean.
+A convention that informs the reader how variable the observed mean is as an estimate of the true mean.
 
-<img src="http://latex.codecogs.com/gif.latex?SE_{\bar{x}}&space;=&space;\frac{s}{\sqrt{n}}" />
+<img src="http://latex.codecogs.com/gif.latex?SE_%7B%5Cbar%7Bx%7D%7D%20%3D%20%5Cfrac%7Bs%7D%7B%5Csqrt%7Bn%7D%7D"/>
 
     SE_{\bar{x}} = \frac{s}{\sqrt{n}}
+
+<script>
+Q>>> What is the equasion for `Standard error of the mean`? <<<
+A>>> $$ SE_{\bar{x}} = \frac{s}{\sqrt{n}} $$ <<<
+</script>
 
 ### Inter quartile range
 
@@ -102,11 +110,18 @@ Largest observation - smallest observation.
 
 ### Coefficient of variation
 
-CV.
+CV. In probability theory and statistics, the coefficient of variation (CV) is a standardized measure of dispersion of a probability distribution or frequency distribution. It is defined as the ratio of the standard deviation to the mean.
 
 <img src="http://latex.codecogs.com/gif.latex?%5Cfrac%7Bs%7D%7B%5Cbar%7Bx%7D%7D" />
 
     \frac{s}{\bar{x}}
+
+<script>
+Q>>> What is the equasion for `Coefficient of variation`? <<<
+A>>> $$ CV = \frac{s}{\bar{x}} $$.
+
+The coefficient of variation (CV) is a standardized measure of dispersion of a probability distribution or frequency distribution. It is defined as the ratio of the standard deviation to the mean. <<<
+</script>
 
 Skewness
 -----
@@ -116,6 +131,13 @@ Data is skewed to the extent that the mean and median differ. Non-skewed data is
 ### Skewed to the right
 
 The mean is greater than the median. The  bulge is on the left.
+
+<script>
+Q>>> The mean of a sample is 3. The median is 2. What is the skewness? <<<
+A>>> The mean is greater than the median so the data is right skewed. <<<
+Q>>> The mean of a sample is 7. The median is 9. What is the skewness? <<<
+A>>> The mean is less than the median so the data is left skewed. <<<
+</script>
 
 ### Skewed to the left
 
