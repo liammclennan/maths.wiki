@@ -52,9 +52,29 @@ Limits of 1/x
 
 <img src="img/1onX.png"/>
 
+<script>
+Q>>> $$ \lim_{x->0^-}\frac{1}{x} = ? $$ <<<
+A>>> $$ \lim_{x->0^-}\frac{1}{x} = -\infty $$ <<<
+Q>>> $$ \lim_{x->0^+}\frac{1}{x} = ? $$ <<<
+A>>> $$ \lim_{x->0^+}\frac{1}{x} = \infty $$ <<<
+</script>
+
 Operations on Limits
 ---
 
 `+, -, /, *` and composition (for continuous functions) are all preserved for limits. This means that a limit can be split into parts and calculated separately. e.g.
 
 <img src="http://latex.codecogs.com/gif.latex?%5Clim_%7Bx-%3Ea%7D%5Cfrac%7Bf%28x%29%7D%7Bg%28x%29%7D%20%3D%20%5Cfrac%7B%5Clim_%7Bx-%3Ea%7Df%28x%29%7D%7B%5Clim_%7Bx-%3Ea%7Dg%28x%29%7D"/>
+
+L'Hôpital's rule
+---
+
+Given a ratio of two functions `f(x)/g(x)` if it is an `indeterminate form`, and `f(x)` and `g(x)` are differentiable then:
+
+    f(x) / g(x) = f'(x) / g'(x)
+
+This can be used to simplify the evaluation of the limit.
+
+NOTE: Indeterminate forms are `(y/0)` and `(+-infty/+-infty)`
+
+NOTE: The process can be applied repeatedly.

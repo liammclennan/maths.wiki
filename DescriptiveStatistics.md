@@ -50,7 +50,7 @@ Use a scatterplot. Shows the relationship between two quantitative variables. Pu
 Measures of central location
 ----
 
-### Mean.
+### Mean
 
 <img src="img/average.gif"/>
 

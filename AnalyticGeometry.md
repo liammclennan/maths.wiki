@@ -103,3 +103,16 @@ A>>> $$ f(x) = -x^2 $$ is $$ f(x) = x^2 $$ reflected about the x-axis. <<<
 </script>
 
 The graph of `f(-x)` is the graph of `f(x)` reflected about the y-axis.
+
+Drawing Graphs
+----
+
+1. Factorise if possible
+
+1. Find y intercept
+
+1. Find x intercepts
+
+1. Determine sign in each interval between x intercepts and discontinuities.
+
+1. Maybe use even / odd symmetry
