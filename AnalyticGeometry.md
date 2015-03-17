@@ -107,12 +107,16 @@ The graph of `f(-x)` is the graph of `f(x)` reflected about the y-axis.
 Drawing Graphs
 ----
 
-1. Factorise if possible
+1. Factorise (top and bottom for rational functions) if possible
+
+1. (Optional) Determine if odd or even
 
 1. Find y intercept
 
 1. Find x intercepts
 
-1. Determine sign in each interval between x intercepts and discontinuities.
+1. Find discontinuities (for rational functions this is divisor = 0)
 
-1. Maybe use even / odd symmetry
+1. Find limits (one-sided limits for all sides of all disconuities and limits +- \infty)
+
+1. Determine sign in each interval between x intercepts and discontinuities.

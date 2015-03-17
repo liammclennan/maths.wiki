@@ -75,6 +75,6 @@ Given a ratio of two functions `f(x)/g(x)` if it is an `indeterminate form`, and
 
 This can be used to simplify the evaluation of the limit.
 
-NOTE: Indeterminate forms are `(y/0)` and `(+-infty/+-infty)`
+NOTE: Indeterminate forms are `(y/0)` and `(+-infty/+-infty)`. To check try substitution. 
 
 NOTE: The process can be applied repeatedly.

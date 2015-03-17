@@ -10,6 +10,8 @@
 
 [Statistics](Statistics)
 
+[TI-nspire CX CAS](TI-nspireCXCAS)
+
 Links
 ---
 
