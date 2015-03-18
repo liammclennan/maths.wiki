@@ -55,7 +55,7 @@ A>>> All the powers are even, therefore $$ f(x) = 4x^4 + 3x^2 + 17 $$ is an even
 If all powers are odd, then the function is odd.
 
 <script>
-Q>>> Is $$ f(x) = 4x^5 + 3x^3 + 5x + 17 $$ an odd function or an even function? <<<
+Q>>> Is $$ f(x) = 4x^5 + 3x^3 + 5x $$ an odd function or an even function? <<<
 A>>> All the powers are even, therefore $$ f(x) = 4x^5 + 3x^3 + 5x + 17 $$ is an odd function. <<<
 </script>
 
