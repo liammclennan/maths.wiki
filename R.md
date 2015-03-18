@@ -26,6 +26,20 @@ Data Frames
 
 The type of rows and columns is a `vector`.
 
+Manually construct data frames by creating vectors for each column.
+
+    age <- c(25, 30, 56)
+    gender <- c("male", "female", "male")
+    weight <- c(160, 110, 220)
+    mydata <- data.frame(age,gender,weight)
+
+      age gender weight
+    1  25   male    160
+    2  30 female    110
+    3  56   male    220
+
+Note that R reflects the name of the vectors for the names of the columns in the data frame.
+
 ### Column Names
 
 Get column names
