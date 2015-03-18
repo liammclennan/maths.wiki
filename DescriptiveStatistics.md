@@ -82,7 +82,7 @@ Written `s^2`. The sum or the squared differences of each item from the mean, di
 
 <script>
 Q>>> What is the formula for sample variance? <<<
-A>>> $$ SampleVariance = s^2 = \frac{1}{n-1}\sum_{i=1}^n (x_i - \bar{x})^2 $$
+A>>> $$ SampleVariance = s^2 = \frac{1}{n-1}\sum_{i=1}^n (x_i - \bar{x})^2 $$ <<<
 </script>
 
 ### Standard error of the mean
