@@ -24,8 +24,7 @@ Q>>> What is the derivative of $$ 7x^4 $$? <<<
 A>>> $$ 28x^3 $$ <<<
 </script>
 
-Constants
-----
+### Constants
 
 The derivative of a constant is `0`.
 
@@ -38,4 +37,40 @@ This can be found from the derivative of polynomials, since `5 = 5x^0 -> 0 * 5x^
 <script type="flashcard">
 Q>>> What is the derivative of $$ 99 $$? <<<
 A>>> $$ 0 $$ because $$ 99 = 99x^0 = 0 * 99x^-1 = 0 $$ <<<
+</script>
+
+### Product Rule
+
+    (uv)' = uv' + u'v
+
+<script type="flashcard">
+Q>>> Where `u` and `v` are functions $$ (uv)' = ? $$ <<<
+A>>> $$ (uv)' = uv' + u'v $$ <<<
+</script>
+
+### Quotient Rule
+
+<img src="http://latex.codecogs.com/gif.latex?%28%5Cfrac%7Bu%7D%7Bv%7D%29%27%20%3D%20%5Cfrac%7Bvu%27%20-%20v%27u%7D%7Bv%5E2%7D"/>
+
+> (\frac{u}{v})' = \frac{vu' - v'u}{v^2}
+
+Note:
+
+* the function `u` is differentiated first in the subtraction in the dividend.
+* The divisor is the original divisor squared.
+
+<script type="flashcard">
+Q>>> $$ (\frac{u}{v})' = ? $$ <<<
+A>>> $$ (\frac{u}{v})' = \frac{vu' - v'u}{v^2} $$ <<<
+</script>
+
+### Chain Rule
+
+<img src="http://latex.codecogs.com/gif.latex?%5Cfrac%7Bd%7D%7Bdx%7D%20f%28g%28x%29%29%20%3D%20f%27%28g%28x%29%29g%27%28x%29"/>
+
+> \frac{d}{dx} f(g(x)) = f'(g(x))g'(x)
+
+<script type="flashcard">
+Q>>> $$ \frac{d}{dx} f(g(x)) = ? $$ <<<
+A>>> $$ \frac{d}{dx} f(g(x)) = f'(g(x))g'(x) $$ <<<
 </script>

@@ -31,6 +31,21 @@ Useful functions
 
 `factor(x^2 + 2x + 1)` - `(x+1)^2`
 
+`diff(x^2,x)` - differentiate an expression (with respect to x)
+
+`D(x->x^2)(x)` - differentiate a function (with respect to x)
+
+<script type="flashcard">
+Q>>> (Maple) What is the maple function to find the derivative of an expression? <<<
+A>>> `diff`
+
+`diff(x^2,x)` <<<
+Q>>> (Maple) What is the maple function to find the derivative of a function? <<<
+A>>> `D`
+
+`D(x -> x^2)(x)` <<<
+</script>
+
 Plotting Functions
 ---
 
@@ -51,6 +66,11 @@ Taking Limits
 Similar to plotting but use the `limit` function. Set x = the value approached by x.
 
     limit((x-> x^3 - 8)(x), x=2)
+
+<script type="flashcard">
+Q>>> (Maple) How would find the $$ \lim_{x \to 2} x^3 - 8 $$? <<<
+A>>> `limit((x -> x^3 - 8)(x), x = 2)` <<<
+</script>
 
 Animation
 ----
