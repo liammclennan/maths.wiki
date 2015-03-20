@@ -74,3 +74,21 @@ A>>> $$ (\frac{u}{v})' = \frac{vu' - v'u}{v^2} $$ <<<
 Q>>> $$ \frac{d}{dx} f(g(x)) = ? $$ <<<
 A>>> $$ \frac{d}{dx} f(g(x)) = f'(g(x))g'(x) $$ <<<
 </script>
+
+Implicit Differentiation
+------
+
+A function defined by a relation is said to be defined implicitly. E.g. `x^2 + y^2 = 0`
+
+To find the derivative (`dy/dx`) differentiate both sides of the equation with respect to `x`, remembering that `y = y(x)`.
+
+Given that `y` is a function, solutions are likely (certain?) to involve the chain rule.
+
+Linear Approximation
+------
+
+If we have `f(a)` but want `f(a+b)` we can use linear approximation.
+
+    L(a+b) = f(a) + f'(a)b
+    or
+    L(x) = f(a) + f'(a)(x-a)
