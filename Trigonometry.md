@@ -21,6 +21,28 @@ also
 
     cot = cos / sin
 
+### "Inverse" Trig Functions
+
+"Inverse" gets scare quotes because it is ambiguous. The inverse trig functions are:
+
+<img src="http://latex.codecogs.com/gif.latex?sin%5E%7B-1%7D%5CTheta"/> = arcsin Ө
+
+    sin^{-1}\Theta
+
+and the same for `cos` and `tan`. Here "inverse" means the inverse function, such that `arcsin(sin(Ө)) = Ө`.
+
+    sin, cos, tan : angle -> ratio
+    arcsin, arccos, arctan: ratio -> angle
+
+This is not to be confused with secant, cosecant and cotangent, which are functions giving the inverse of an applied trig function.
+
+<script>
+Q>>> `1/sin(x) = ?` <<<
+A>>> `csc(x)` <<<
+Q>>> `sin(arcsin(x)) = ?` <<<
+A>>> `x` <<<
+</script>
+
 Identities
 ---
 

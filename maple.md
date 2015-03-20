@@ -45,6 +45,13 @@ Anonymous functions can be plotted, but they have to be applied to be able to sp
 
     plot([(x->x^2)(x),(x->(x-1)^2)(x)], x=-2..2)
 
+Taking Limits
+----
+
+Similar to plotting but use the `limit` function. Set x = the value approached by x.
+
+    limit((x-> x^3 - 8)(x), x=2)
+
 Animation
 ----
 

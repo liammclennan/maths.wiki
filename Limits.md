@@ -41,9 +41,11 @@ The proceedure to find limits of rational expressions by using <img src="http://
 * Rewrite in terms of `1/x`
 * Substitute `1/x -> 0`
 
+NOTE: **only works for limits to infinity**
+
 ### Using Dominant Function Method
 
-Useful for finding the limit to infinity of rational expressions. When taking the limits of sums or differences we can ignore all but the dominant function. The dominant function is the one that changes quickest as the limit is approached. Much like summing O complexities.
+Useful for finding the **limit to infinity** of rational expressions. When taking the limits of sums or differences we can ignore all but the dominant function. The dominant function is the one that changes quickest as the limit is approached. Much like summing O complexities.
 
 Limits of 1/x
 ---
@@ -75,6 +77,6 @@ Given a ratio of two functions `f(x)/g(x)` if it is an `indeterminate form`, and
 
 This can be used to simplify the evaluation of the limit.
 
-NOTE: Indeterminate forms are `(y/0)` and `(+-infty/+-infty)`. To check try substitution. 
+NOTE: Indeterminate forms are `(y/0)` and `(+-infty/+-infty)`. To check try substitution.
 
 NOTE: The process can be applied repeatedly.
