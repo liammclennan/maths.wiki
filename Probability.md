@@ -8,19 +8,13 @@ i.e. the probability of event `E` is the # of outcomes that belong to the event 
 
 The complement of an event `A` is the rest of the sample space:
 
-<img src="http://latex.codecogs.com/gif.latex?%5Cbar%7BA%7D%20%3D%20S%20-%20A"/>
+$ \bar{A} = S - A $
 
-    \bar{A} = S - A
+$ P(\bar{A}) = 1 - P(A) $
 
-<img src="http://latex.codecogs.com/gif.latex?P%28%5Cbar%7BA%7D%29%20%3D%201%20-%20P%28A%29"/>
-
-    P(\bar{A}) = 1 - P(A)
-
-<img src="http://latex.codecogs.com/gif.latex?P%28A%29%20&plus;%20P%28%5Cbar%7BA%7D%29%20%3D%20P%28S%29%20%3D%201"/>
+$ P(A) + P(\bar{A}) = P(S) = 1 $
 
 i.e. The event `A` or its compliment must always happen. So it has the same probability as the sample space, which is `1`.
-
-    P(A) + P(\bar{A}) = P(S) = 1
 
 ### Probability of combined events
 
