@@ -30,6 +30,12 @@ Probability of B, given A:
 
     P(B|A) = P(A ∩ B) / P(A)
 
+### Addition rule for disjoint events
+
+For **disjoint** events.
+
+    P(A or B) = P(A) + P(B)
+
 #### Product Rule
 
 For independent events `P(B|A) = P(B)` so the conditional probability rule becomes `P(B|A) = P(A ∩ B) / P(A)` or `P(A ∩ B) = P(B|A) * P(A)`

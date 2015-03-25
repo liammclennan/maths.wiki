@@ -33,7 +33,17 @@ Useful functions
 
 `diff(x^2,x)` - differentiate an expression (with respect to x)
 
+`diff(x^2, x$2)` - 2nd derivative (or higher)
+
 `D(x->x^2)(x)` - differentiate a function (with respect to x)
+
+`(D@@2)(f)` - differentiate a function twice
+
+NOTE: A suffix of @@n runs any command n times.
+e.g.
+
+    f:= x-> 2x
+    (f@@2)(3) = 12
 
 <script type="flashcard">
 Q>>> (Maple) What is the maple function to find the derivative of an expression? <<<
@@ -44,6 +54,8 @@ Q>>> (Maple) What is the maple function to find the derivative of a function? <<
 A>>> `D`
 
 `D(x -> x^2)(x)` <<<
+Q>>> (Maple) What is the maple syntax for the 2nd derivative of $$ x^2 $$? <<<
+A>>> `diff(x^2, x$2)` <<<
 </script>
 
 Plotting Functions

@@ -4,7 +4,7 @@ Experiment:       Toss coin 10 times
 Random Variable:  # of heads
 Outcome:          7 heads, 3 tails
 
-`Random` seems a bit misleading, since we can know the probability of particular outcomes. We call a phenomenon random if individual outcomes are uncertain. 
+`Random` seems a bit misleading, since we can know the probability of particular outcomes. We call a phenomenon random if individual outcomes are uncertain.
 
 By convention, the random variable itself is given an upper-case identifier (`X`), while a particular instance of the random variable is given a lower-case identifier (`x`).
 
@@ -44,9 +44,10 @@ $$ P(X = x) = {n \choose x}p^x(1-p)^{n-x} $$
 
 therefore, `X = # of heads, x = 7, n = 10, p=0.5`
 
-
 $$ P(X = 7) = {10 \choose 7}0.5^70.5^3 =  $$
 
 Explanation:
 
 $0.5^7 * 0.5^3$ is the probability of any one way of getting 7 heads out of 10, e.g. HHHHHHHTTT or TTTHHHHHHH. ${10 \choose 7}$ is the number of ways in which 7 heads out of ten can occur.
+
+NOTE: TI-nspire has this function as binomPdf(n, p, x). (not case sensitive). Also has nPr and nCr functions.

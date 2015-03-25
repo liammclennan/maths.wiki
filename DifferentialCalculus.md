@@ -84,6 +84,22 @@ To find the derivative (`dy/dx`) differentiate both sides of the equation with r
 
 Given that `y` is a function, solutions are likely (certain?) to involve the chain rule.
 
+Related Rates
+-----
+
+1. Write down the known values
+
+1. Express the relationship between the known quantities.
+
+1. Differentiate both sides and solve.
+
+E.g. Square dl/dt = -2 and dw/dt = 2. When l = 12 and w = 5.
+
+    A = l * w
+    dA/dt = dl/dt w + dw/dt l (by product rule)
+    dA/dt = -2*5 + 2*12
+          = 14 cm^2/s increasing
+
 Linear Approximation
 ------
 
