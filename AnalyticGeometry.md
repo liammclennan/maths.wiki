@@ -120,3 +120,17 @@ Drawing Graphs
 1. Find limits (one-sided limits for all sides of all disconuities and limits +- \infty)
 
 1. Determine sign in each interval between x intercepts and discontinuities.
+
+Point of Inflection
+-----
+
+The point at which the sign of the curvature changes ie. the point where the sign of the derivative changes. Think of it as the point when the direction of turning changes.
+
+To find the point of inflection, solve the second derivative for y=0. In the picture below, this is the point where the green line crosses the x-axis. Note that it corresponds to the point point where the original function (`f`) turns.
+
+In maple
+
+    f:=x^3-2*x^2-x+2
+    plot([f,diff(f,x),diff(diff(f,x))],x = -2 .. 3, y = -5 .. 5, color = [red, blue, green])
+
+<img src="img/inflection.png"/>

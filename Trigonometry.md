@@ -13,17 +13,18 @@ therefore
 
     tan = sin / cos
 
-also
+Reciprocal trig ratios
+---
 
-    sec = 1 / cos
+    sec = 1 / cos = hypotenuse / adjacent
 
-    csc = 1 / sin
+    csc = 1 / sin = hypotenuse / opposite
 
-    cot = cos / sin
+    cot = 1 / tan = cos / sin =  adjacent / opposite
 
 ### "Inverse" Trig Functions
 
-"Inverse" gets scare quotes because it is ambiguous. The inverse trig functions are:
+"Inverse" gets scare quotes because I confuse them with reciprocal trig functions. The inverse trig functions are:
 
 <img src="http://latex.codecogs.com/gif.latex?sin%5E%7B-1%7D%5CTheta"/> = arcsin Ө
 
@@ -34,7 +35,11 @@ and the same for `cos` and `tan`. Here "inverse" means the inverse function, suc
     sin, cos, tan : angle -> ratio
     arcsin, arccos, arctan: ratio -> angle
 
-This is not to be confused with secant, cosecant and cotangent, which are functions giving the inverse of an applied trig function.
+This is not to be confused with secant, cosecant and cotangent, which are reciprocal trig functions.
+
+The inverse trig functions are functions from ratios to angles.
+
+NOTE: only works in range [-1,1] and range [-pi/2,pi/2] (because of horizontal rule test for inverse functions)
 
 <script>
 Q>>> `1/sin(x) = ?` <<<

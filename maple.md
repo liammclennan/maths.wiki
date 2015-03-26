@@ -45,6 +45,8 @@ e.g.
     f:= x-> 2x
     (f@@2)(3) = 12
 
+`implicitdiff(x^2 + y^2 = 1,x,y) = -x/y` - Differentiate equations (not functions)
+
 <script type="flashcard">
 Q>>> (Maple) What is the maple function to find the derivative of an expression? <<<
 A>>> `diff`
