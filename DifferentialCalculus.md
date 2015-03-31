@@ -108,3 +108,38 @@ If we have `f(a)` but want `f(a+b)` we can use linear approximation.
     L(a+b) = f(a) + f'(a)b
     or
     L(x) = f(a) + f'(a)(x-a)
+
+Stationary Points
+-----
+
+$$ f'(x) = 0 $$
+
+Represent a horizontal line. Give local minimums and maximums of smooth curves.
+
+If $f''(x) < 0$ then it is a local max.
+
+If $f''(x) > 0$ then it is a local minimum.
+
+If $f''(x) = 0$ and $f'''(x) \neq 0$ then it is a **horizontal inflection point** (as for $x^3$).
+
+Local min and max can also occur where f'' is not defined (corners) or endpoints.
+
+<script>
+Q>>> $$f'(2) = 0$$. What does this tell us? <<<
+A>>> That the slope of f is 0 at x = 2, therefore x=2 is a turning point or point of inflection. <<<
+Q>>> $$f'(2) = 0$$ and $$f''(2) = -4$$. What does this tell us? <<<
+A>>> $x = 2$ is a local maximum, because $$f'(2) = 0$$ tells us it is a turning point or a point of inflection, and $$f''(2) < 0$$ tells us it is concave down.<<<
+</script>
+
+Concavity
+----
+
+The **concavity** of a curve is given by the double derivative (f'').
+
+Where $ f''(x) < 0$ then concave down.
+Where $ f''(x) > 0$ then concave up.
+
+Point of Inflection
+----
+
+Where the concavity changes sign, that is, where $f''$ crosses the x axis. This is where $f''(x) = 0$ and changes sign about the point (generally when $f'''(x) \neq 0$).
