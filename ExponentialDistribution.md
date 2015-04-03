@@ -8,3 +8,9 @@ Or, how long something lasts for where the chance of failure at any instant stay
 $\alpha = \text{average number per unit of time} \therefore \frac{1}{a} = \text{average time}$
 
 $$ P(X \leq x) = 1 - e^{-\alpha t} $$
+
+### Using R
+
+`P(X > 3)` where $\alpha = 2$ therefore rate = $1/2$
+
+    pexp(3, rate=1/2, lower.tail=FALSE)

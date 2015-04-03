@@ -143,3 +143,10 @@ Point of Inflection
 ----
 
 Where the concavity changes sign, that is, where $f''$ crosses the x axis. This is where $f''(x) = 0$ and changes sign about the point (generally when $f'''(x) \neq 0$).
+
+Newton's Method
+----
+
+If $x_0$ is a guess for a solution for $f(x) = 0$ then a better guess might be:
+
+$$ x_1 = x_0 - \frac{f(x_0)}{f'(x_0)} $$
