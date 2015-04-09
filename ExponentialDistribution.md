@@ -14,3 +14,7 @@ $$ P(X \leq x) = 1 - e^{-\alpha t} $$
 `P(X > 3)` where $\alpha = 2$ therefore rate = $1/2$
 
     pexp(3, rate=1/2, lower.tail=FALSE)
+
+### Memoryless property
+
+The exponential distribution has the memoryless property, meaning that any time already waited does not effect the probability of an event occuring in the next $t$ units of time. 

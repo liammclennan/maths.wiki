@@ -22,6 +22,13 @@ How many standard deviations away from the mean is a value?
 
 $$ Z = \frac{X - \mu}{\sigma} $$
 
+<script>
+Q>>> The `Z-score` is ... <<<
+A>>> The 'standard score' or number of standard deviations a datum is above the mean. A negative value indicates the value is below the mean. <<<
+Q>>> $$ Z = \text{?} <<<
+A>>> $$ Z = \frac{X-\mu}{\sigma} $$ <<<
+</script>
+
 ### Using R
 
 Use the normal distribution to find the probability of a variable being less than z. Value to probability.

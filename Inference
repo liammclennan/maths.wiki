@@ -64,4 +64,16 @@ NOTE: To satisfy the required assumptions $n\hat{p} >5$ and $n(1-\hat{p}) > 5$.
 
     prop.test(x, n, conf.level=0.95, correct=F)
 
-Where `x` is the number of successes, `n` is the size of the sample. The result includes a confidence interval. 
+Where `x` is the number of successes, `n` is the size of the sample. The result includes a confidence interval.
+
+Sample Size for Required Margin of Error (Quantitative Data)
+---
+
+We can determine the required sample size (`n`) for a given margin of error (`m`) by:
+
+$$ n = (\frac{z^*\sigma}{m})^2 $$
+
+Sample Size for Required Margin of Error (Qualitative Data)
+---
+
+$$ n = (\frac{z^*}{m})^2 p(1-p) $$
