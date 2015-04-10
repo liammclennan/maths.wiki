@@ -13,6 +13,8 @@ To estimate the mean of the population $\mu$ we use the mean of the sample $\bar
 Confidence Intervals
 -----
 
+Confidence intervals state how trustworthy our inferences about a population are.
+
 Give, or assuming $\bar{x}$ is normally distributed we can give a confidence interval by relying on the normal distribution.
 
 ### 95% confidence interval
