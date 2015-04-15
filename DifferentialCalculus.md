@@ -150,3 +150,8 @@ Newton's Method
 If $x_0$ is a guess for a solution for $f(x) = 0$ then a better guess might be:
 
 $$ x_1 = x_0 - \frac{f(x_0)}{f'(x_0)} $$
+
+<script>
+Q>>> if $$x_0$$ is a guess for a root of the function `f`, Newton's method suggests that a better guess is...  <<<
+A>>> $$x_1 = x_0 - \frac{f(x_0)}{f'(x_0)}$$ <<<
+</script>

@@ -26,7 +26,7 @@ Useful functions
 `fsolve(eqn,r);` - solve numerically (to decimal approximation)
 
 `fsolve(eqn,r=-1..10)` - solve in the range -1..10
--
+
 `expand((x+1)^2)` - `x^2 + 2x + 1`
 
 `factor(x^2 + 2x + 1)` - `(x+1)^2`
@@ -46,6 +46,10 @@ e.g.
     (f@@2)(3) = 12
 
 `implicitdiff(x^2 + y^2 = 1,x,y) = -x/y` - Differentiate equations (not functions)
+
+`isolate(2x+y=60,y)` - Rearrange an equation to isolate a variable.
+
+`unapply(x^2,x)` - Convert an expression into a function.
 
 <script type="flashcard">
 Q>>> (Maple) What is the maple function to find the derivative of an expression? <<<

@@ -47,6 +47,8 @@ A>>> $$ b^2 - 4ac = 1 - 4*2 = -7 $$ since $$ -7 < 0 $$ therefore the equation ha
 
 Q>>> How many roots does the following equation have? $$ 5x^2 + 3x - 3 $$ <<<
 A>>> $$ b^2 - 4ac = 9 - 4 * 5 * -3 = 69 $$ and $$ 69 > 0 $$ therefore the equation has 2 real roots. <<<
+Q>>> What is the maximum number of turning points that the polynomial $$ f(x) = 3x^4 - 2x^5 + 19 $$ could have? <<<
+A>>> The degree of the polynomial minus 1 = `5-1 = 4`  <<<
 </script>
 
 Factoring
