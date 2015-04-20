@@ -77,6 +77,11 @@ When plotting multiple functions without specifying colours, Maple uses the sequ
 Anonymous functions can be plotted, but they have to be applied to be able to specify a range.
 
     plot([(x->x^2)(x),(x->(x-1)^2)(x)], x=-2..2)
+    
+### Plotting Implicit Functions
+
+    with(plots, implicitplot)
+    implicitplot(x^2 + y^2 = 1, x = -5 .. 5, y = -5 .. 5)
 
 Taking Limits
 ----

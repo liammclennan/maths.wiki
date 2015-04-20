@@ -25,7 +25,7 @@ $$ Z = \frac{X - \mu}{\sigma} $$
 <script>
 Q>>> The `Z-score` is ... <<<
 A>>> The 'standard score' or number of standard deviations a datum is above the mean. A negative value indicates the value is below the mean. <<<
-Q>>> $$ Z = \text{?} <<<
+Q>>> $$ Z = \text{?} $$ <<<
 A>>> $$ Z = \frac{X-\mu}{\sigma} $$ <<<
 </script>
 

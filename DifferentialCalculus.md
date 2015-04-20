@@ -2,9 +2,7 @@ The derivative is the instantaneous rate of change of a function at a point. Als
 
 The derivative (at a point) is the limit of `Δy/Δx` as the range `Δx` becomes arbitrarily small.
 
-Thus, <img src="http://latex.codecogs.com/gif.latex?f%27%28a%29%20%3D%20%5Clim_%7Bh%20%5Cto%200%7D%20%5Cfrac%7Bf%28a&plus;h%29%20-%20f%28a%29%7D%7Bh%7D"/>
-
-> f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}
+Thus, $f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}$
 
 The derivative only exists if a suitable limit exists. Functions have derivatives if:
 
@@ -15,9 +13,7 @@ The derivative only exists if a suitable limit exists. Functions have derivative
 Polynomial Derivatives
 ---
 
-<img src="http://latex.codecogs.com/gif.latex?%5Cfrac%7Bdx%5En%7D%7Bdx%7D%20%3D%20nx%5E%7Bn-1%7D"/>
-
-> \frac{dx^n}{dx} = nx^{n-1}
+$$\frac{dx^n}{dx} = nx^{n-1}$$
 
 <script type="flashcard">
 Q>>> What is the derivative of $$ 7x^4 $$? <<<
@@ -28,11 +24,9 @@ A>>> $$ 28x^3 $$ <<<
 
 The derivative of a constant is `0`.
 
-<img src="http://latex.codecogs.com/gif.latex?%5Cfrac%7Bdc%7D%7Bdx%7D%20%3D%200"/>
+$$\frac{dc}{dx} = 0$$
 
-> \frac{dc}{dx} = 0
-
-This can be found from the derivative of polynomials, since `5 = 5x^0 -> 0 * 5x^-1 = 0`
+This can be found from the derivative of polynomials, since $5 = 5x^0 -> 0 * 5x^-1 = 0$.
 
 <script type="flashcard">
 Q>>> What is the derivative of $$ 99 $$? <<<
@@ -126,7 +120,7 @@ Local min and max can also occur where f'' is not defined (corners) or endpoints
 
 <script>
 Q>>> $$f'(2) = 0$$. What does this tell us? <<<
-A>>> That the slope of f is 0 at x = 2, therefore x=2 is a turning point or point of inflection. <<<
+A>>> That the slope of f is 0 at x = 2, therefore x=2 is a turning point or horizontal point of inflection. <<<
 Q>>> $$f'(2) = 0$$ and $$f''(2) = -4$$. What does this tell us? <<<
 A>>> $x = 2$ is a local maximum, because $$f'(2) = 0$$ tells us it is a turning point or a point of inflection, and $$f''(2) < 0$$ tells us it is concave down.<<<
 </script>
@@ -143,6 +137,15 @@ Point of Inflection
 ----
 
 Where the concavity changes sign, that is, where $f''$ crosses the x axis. This is where $f''(x) = 0$ and changes sign about the point (generally when $f'''(x) \neq 0$).
+
+<script>
+Q>>> What are the two requirements for a point of inflection?  <<<
+A>>> A point of inflection is defined as a point where the concavity changes. The requirements are:
+
+1. $$f''(x) = 0$$
+
+1. f'' changes sign about the point ($$f'''(x) \neq 0$$). <<<
+</script>
 
 Newton's Method
 ----
