@@ -14,7 +14,7 @@ Often written as N(mean, variance)
 Standard Normal Distribution
 ----
 
-$$ N(0,1^2) $$
+$$ N(0,1) $$
 
 ### Z Score
 

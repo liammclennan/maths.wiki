@@ -26,11 +26,9 @@ Reciprocal trig ratios
 
 "Inverse" gets scare quotes because I confuse them with reciprocal trig functions. The inverse trig functions are:
 
-<img src="http://latex.codecogs.com/gif.latex?sin%5E%7B-1%7D%5CTheta"/> = arcsin Ө
+$$ sin^{-1} \theta = arcsin \theta $$
 
-    sin^{-1}\Theta
-
-and the same for `cos` and `tan`. Here "inverse" means the inverse function, such that `arcsin(sin(Ө)) = Ө`.
+and the same for `cos` and `tan`. Here "inverse" means the inverse function, such that $arcsin(sin \theta) = \theta$.
 
     sin, cos, tan : angle -> ratio
     arcsin, arccos, arctan: ratio -> angle
@@ -42,10 +40,10 @@ The inverse trig functions are functions from ratios to angles.
 NOTE: only works in range [-1,1] and range [-pi/2,pi/2] (because of horizontal rule test for inverse functions)
 
 <script>
-Q>>> `1/sin(x) = ?` <<<
-A>>> `csc(x)` <<<
-Q>>> `sin(arcsin(x)) = ?` <<<
-A>>> `x` <<<
+Q>>> $$\frac{1}{sin(x)} = \text{?}$$ <<<
+A>>> $$csc(x)$$ <<<
+Q>>> $$sin(arcsin(x)) = \text{?}$$ <<<
+A>>> $$x$$ <<<
 </script>
 
 Identities
@@ -53,12 +51,12 @@ Identities
 
 ### Pythag Result
 
-    sin^2θ + cos^2θ = 1
+$$ sin^2 \theta + cos^2 \theta = 1 $$
 
 ### Double Angles
 
-    sin 2θ = 2sinθcosθ
-    cos 2θ = cos^2θ - sin^2θ = 1 - 2sin^2θ
+$$ sin 2 \theta = 2sin \theta cos\theta $$
+$$ cos 2 \theta = cos^2 \theta - sin^2 \theta = 1 - 2sin^2 \theta $$
 
 ### Trig Sums
 
@@ -67,9 +65,9 @@ Identities
 
 ### Negative Angles
 
-    cos -θ = cos θ
-    sin -θ = - sin θ
-    tan -θ = - tan θ
+$$ cos - \theta = cos  \theta $$
+$$ sin - \theta = - sin  \theta $$
+$$ tan - \theta = - tan  \theta $$
 
 Simplifying Trig Expressions
 -----

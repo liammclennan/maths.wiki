@@ -46,7 +46,7 @@ Approximate P-values using a test statistic and critical values from a table.
 One-sample Z test statistic
 ---
 
-$$ Z = \frac{\bar{X} - \mu}{\frac{S}{\sqrt{n}}} \sim N(0,1) $$
+$$ Z = \frac{\bar{X} - \mu}{\frac{\sigma}{\sqrt{n}}} \sim N(0,1) $$
 
 Then find the probability (assuming N(0,1)) of Z. This requires $n$ to be large (>30).
 
@@ -115,3 +115,23 @@ Example from slides:
     sample estimates:
     p
     0.274
+    
+Types of Errors
+----
+
+### Type 1 Error
+
+$H_0$ is true, but we reject it. I.e. we claim a statistically significant effect when there isn't one. 
+
+> Convicting an innocent person
+
+### Type 2 Error
+
+$H_0$ is false, ($H_a$ is true) but we do not reject $H_0$. I.e. there is a statistically significant effect, but we do not claim it.
+
+> Releasing a guilty person
+
+Power
+----
+
+Probability of correctly rejecting $H_0$. Probability of rejecting H_0|it is false.

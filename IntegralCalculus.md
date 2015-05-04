@@ -16,7 +16,7 @@ and
 
 $$ \int 2x dx = x^2 + C $$
 
-`C` is an unknown constant.
+`C` is an unknown constant called the 'constant of integration'.
 
 Integrating exponents and Coefficients
 ---
@@ -45,3 +45,63 @@ Q>>> What is $$\int \frac{1}{x} dx$$ ? <<<
 A>>> $$ ln|x| + C $$ <<<
 </script>
 
+### Reverse Integral
+
+$$ \int_a^b f(x) dx = - \int_{b}^{a} f(x) dx $$
+
+Definite integrals are the signed area under the curve. Area above the x axis is positive, area below the x axis is negative. Thus, $\int_a^b sin(x) dx = 0$. 
+
+Fundamental Theorem of Calculus
+----
+
+Part 1: 
+
+Integration and differentiation are inverse operations. The derivative of an integral of a function, gives the function. 
+
+Part 2:
+
+Definite integrals are the indefinite integral applied to the upper bound minus the indefinite integral applied to the lower bound. i.e.
+
+$$ \int_a^b f(x) dx = (\int f(x) dx)(b) - (\int f(x) dx)(a) $$
+
+Odd and Even Functions
+----
+
+Intuitively, $\int_{-a}^a$ of an even function is $2 * \int_0^a$.
+
+$\int_{-a}^a$ of an odd function is $0$.
+
+Warnings
+---
+
+* Only works over continuous intervals. 
+
+* Area under the curve is signed, so questions asking for the area between the curve and the x-axis have to be split at x intercepts. Then sum the absolute values of the individual areas.  
+
+Maple Integration
+--------------
+
+### Indefinite Integration:
+
+    f1 := x^7-4*x^3+3;
+                              7      3    
+                             x  - 4 x  + 3
+    r1 := int(f1, x);
+                            1  8    4      
+                            - x  - x  + 3 x
+                            8              
+
+### Definite Integration
+
+$$ \int_1^2 \frac{1}{(x+3)^3} + \frac{1}{x} dx $$
+
+    f2 := 1/(x+3)^3+1/x;
+                             1       1
+                          -------- + -
+                                 3   x
+                          (x + 3)     
+                          
+    r2 := int(f2, x = 1 .. 2);
+                               9         
+                              --- + ln(2)
+                              800        
