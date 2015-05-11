@@ -1,6 +1,8 @@
 Inference
 ===
 
+[Inference Based On Two Samples](InferenceBasedOnTwoSamples)
+
 Inference from a Single Sample
 ----
 
@@ -44,6 +46,14 @@ If $\sigma$ is unknown we use $s$, and instead of using the `9999` degrees of fr
 $$ \bar{x} \pm t^*_{n-1} \frac{s}{\sqrt{n}} $$
 
 NOTE: All of this requires $n>30$ of confirmation that $\bar{x}$ is normally distributed via a QQ Normal Plot.
+
+**Required Assumptions**
+
+* the data be approximately normal
+* the data be relatively symetrical
+* the data be unimodal
+* the data have no outliers
+* the sample be taken randomly
 
 Confidence Intervals for Population Proportions
 ---
