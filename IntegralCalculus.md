@@ -1,6 +1,8 @@
 Integral Calculus
 ===
 
+[Integration Applications](IntegrationApplications)
+
 Antiderivative / Indefinite Integral
 ----
 
@@ -76,7 +78,24 @@ Warnings
 
 * Only works over continuous intervals. 
 
-* Area under the curve is signed, so questions asking for the area between the curve and the x-axis have to be split at x intercepts. Then sum the absolute values of the individual areas.  
+* Area under the curve is signed, so questions asking for the area between the curve and the x-axis have to be split at x intercepts. Then sum the absolute values of the individual areas. 
+
+Substitution Method
+----
+
+The basic procedure:
+
+1. Choose a substitution ($u$)
+
+1. Differentiate $u$ to get $\frac{du}{dx}$. Make $dx$ the subject of the equasion.
+
+1. Substitute everything to get rid of $x$s. 
+
+1. Do the new integral, or do another substitution. 
+
+1. Replace $u$ by its value to get back to a function of $x$. 
+
+> NOTE: Don't forget to add the constant of integration ($+ C$).
 
 Maple Integration
 --------------

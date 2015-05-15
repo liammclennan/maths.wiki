@@ -76,6 +76,10 @@ The test statistic and sampling distribution are:
 
 $$ t = \frac{\bar{x}_1 - \bar{x}_2 - (\mu_1 - \mu_2)}{\sqrt{{s_p}^2(\frac{1}{n_1} + \frac{1}{n_2})}} \sim t_{n_1 + n_2 - 2} $$
 
+### Using R
+
+    t.test(saliva.pH~sample, alternative='two.sided', conf.level=.95, var.equal=TRUE, data=saliva)
+
 Comparing Population Variances (F-test of variance)
 ----
 
@@ -116,6 +120,51 @@ $$ t = \frac{\bar{X}_d - \mu_d}{s_d / \sqrt{n}} \sim t_{n-1} $$
 
 > NB: $d$ is for difference. $\mu_d = 0$. $\bar{X}_d$ is the mean of the differences.
 
+Analysis of 2 Qualitative Samples
+===
+
+Testing for the equality of two population proportions from two samples.
+
+2 sample Z-test of proportion
+----------
+
+For two independent samples of qualitative data. 
+
+$H_0: p_1 = p_2$
+
+### Conditions required for a 2 sample Z-test of proportions
+
+Sample size must be large enough for the normal approximation to be reasonable.
+
+* $n_1\hat{p}_1 \ge 5$
+* $n_1(1-\hat{p}_1) \ge 5$
+* $n_2\hat{p}_2 \ge 5$
+* $n_2(1-\hat{p}_2) \ge 5$
+
+Test statistic and sampling distribution:
+
+$$ Z = \frac{\hat{p}_1 - \hat{p}_2}{\sqrt{\hat{p}(1-\hat{p})(\frac{1}{n_1}+\frac{1}{n_2})}} \sim N(0,1) $$
+
+where $\hat{p}$ is the pooled sample proportion and is given by:
+
+$$ \hat{p} = \frac{\text{count of successes in both samples combined}}{\text{count of observations in both samples}} $$
+
+<script type="flashcard">
+Q>>> What is the correct test, test statistic and sampling distribution for 2 independent samples of qualitative data? <<<
+A>>> 2 sample Z-test of proportion. 
+
+$$ Z = \frac{\hat{p}_1 - \hat{p}_2}{\sqrt{\hat{p}(1-\hat{p})(\frac{1}{n_1}+\frac{1}{n_2})}} \sim N(0,1) $$ <<<
+</script>
+
+### Using R
+
+    prop.test(c(x1,x2), c(n1,n2), alternative="two.sided", correct= F)
+
+where:
+
+* x1, x2 are the number of successes
+* n1, n2 are the sample sizes
+* alternative is "two.sided" or "less" or "greater"
 
 
-
+<img src="img/summarySTA401.png" alt="summary"/>
