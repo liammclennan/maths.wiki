@@ -124,3 +124,27 @@ $$ \int_1^2 \frac{1}{(x+3)^3} + \frac{1}{x} dx $$
                                9         
                               --- + ln(2)
                               800        
+                              
+Numerical Approximation
+------
+
+Not all integrals can be evaluated. In other cases we use numerical approximation, usually by dividing the area into $n$ fixed width panels.
+
+The area of each panel can be approximated by considering them as rectangles or trapezoids. 
+
+### Trapezoidal Rule
+
+$$ \int_a^b f(x) \: dx \approx \frac{b-a}{2}(f(a) + f(b)) $$
+
+This can be used with panels by calculating them individually and adding the result. Given $n$ is the number of panels and $a = x1 < x2 < ... < xN+1 = b$ then:
+
+$$ \int_a^b f(x) \: dx \approx \frac{b-a}{2n} \sum_{k=1}^n (f(x_{k+1}) + f(x_k)) $$
+
+### Simpson's Rule
+
+Uses quadratic polynomials to approximate the integral of a function, compared to the straight lines used by the Trapezoidal Rule. 
+
+$$ \int_a^b f(x) \: dx \approx \frac{b-a}{6}(f(a) + 4f(\frac{a+b}{2}) + f(b)) $$
+
+
+

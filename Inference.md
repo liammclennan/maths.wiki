@@ -1,11 +1,16 @@
 Inference
 ===
 
-[Inference Based On One Sample](InferenceBasedOnOneSample)
+[Inference Based On One Sample](InferenceBasedOnOneSample.html)
 
-[Inference Based On Two Samples](InferenceBasedOnTwoSamples)
 
-[Hypothesis Testing](HypothesisTesting)
+[Inference Based On Two Samples](InferenceBasedOnTwoSamples.html)
 
-[Confidence Intervals](ConfidenceIntervals)
 
+[Inference Based On More Than Two Samples](InferenceBasedOnMoreThanTwoSamples.html)
+
+
+[Hypothesis Testing](HypothesisTesting.html)
+
+
+[Confidence Intervals](ConfidenceIntervals.html)
