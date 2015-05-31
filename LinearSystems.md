@@ -5,7 +5,7 @@ output:
 ---
 
 Linear Systems
-====
+=====
 
 [Matrices](Matrices.html)
 
@@ -29,28 +29,28 @@ $$-x+5y-5z=6$$
 
 is:
 
-\[ \left( \begin{array}{ccc}
+$$ \left( \begin{array}{ccc}
 3 & -4 & 0 \\
 0 & 4 & 2 \\
--1 & 5 & -5 \end{array} \right)\]
+-1 & 5 & -5 \end{array} \right)$$
 
 The **column of constants** is:
 
-\[
+$$
 \left( \begin{array}{c}
 3 \\
 -1 \\
 6 \end{array} \right)
-\]
+$$
 
 The augmented matrix is:
 
-\[ \left( \begin{array}{cccc}
+$$ \left( \begin{array}{cccc}
 3 & -4 & 0 & 3 \\
 0 & 4 & 2 & -1 \\
--1 & 5 & -5 & 6 \end{array} \right)\]
+-1 & 5 & -5 & 6 \end{array} \right)$$
 
-A matrix with $m$ rows and $n$ columns is called a $m$ x $n$ matrix.  The (i,j)th entry of a matrix is the number in the ith row and jth col-umn.
+A matrix with $m$ rows and $n$ columns is called a $m$ x $n$ matrix.  The (i,j)th entry of a matrix is the number in the ith row and jth column.
 
 > NB. Matrices are 1 indexed, and in the opposite order to cartesian coordinates.
 
@@ -76,6 +76,8 @@ Solve from the bottom up.
 * leading entries are all 1,
 * leading entries in lower rows are to the right (ie there are 0s below all leading entries), and
 * there are 0s above all leading entries.
+
+**Submatrix** - given a matrix $A$, the $( i th, j th)$ submatrix, $A_{ij}$ is the matrix obtained from $A$ by deleting the i th row, and j th column.
 
 Row Operations
 ----
@@ -125,9 +127,18 @@ Useful packages:
 
 ### Guassian Elemination and Backwards Substitution
 
-    A := `<|>`(`<,>`(1, 2, 3), `<,>`(1, 4, 6), `<,>`(2, -3, -5))
-    b := `<,>`(9, 1, 0)
+    A := <<1, 2, 3>|<1, 4, 6>|<2, -3, -5>>
+    b := <9, 1, 0>
     aug := <A|b>
     GaussianElimination(aug)
     BackwardSubstitute(C)
     ReducedRowEchelonForm(aug)
+
+Determinants
+---------
+
+The value that determines if a system of linear equations has a unique solution. For $2*2$ matrices it is $ad -bc$. Only exists for square matrices.
+
+Written $|A|$ or $det(A)$.
+
+$$ det(A) = \sum_{j=1}^n (-1)^{j+1} a_{1j} det(A_{1j}) $$

@@ -1,12 +1,14 @@
-[DescriptiveStatistics](DescriptiveStatistics)
+[Home](Home.html)
+
+[DescriptiveStatistics](DescriptiveStatistics.html)
+
+[Probability](Probability.html)
 
 
-[Probability](Probability)
+[R](R.html)
 
+[Random Variables](RandomVariables.html)
 
-[R](R)
-
-
-[Random Variables](RandomVariables)
+[Regression](Regression.html)
 
 [Inference](Inference.html)

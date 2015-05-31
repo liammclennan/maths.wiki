@@ -14,12 +14,12 @@ Transpose
 
 Interchange rows and columns. $a_{ij}$ becomes $a_{ji}$.
 
-\[ \left( \begin{array}{ccc}
+$$ \left( \begin{array}{ccc}
 1 & 2 & 3 \\
 4 & 5 & 6 \end{array} \right)^T = \left( \begin{array}{cc}
 1 & 4 \\
 2 & 5 \\
-3 & 6 \end{array} \right)\]
+3 & 6 \end{array} \right) $$
 
 Addition and Subtraction
 ----
@@ -58,16 +58,16 @@ The matrix such that $A + -A = 0$, which is $-1*A$.
 
 The matrix such that $A_{mn} * I = A_{mn}$. The identity matrix must be $n * n$ and is written $I_n$. It is a square matrix with ones on the top-left to bottom-right diagonal and all other numbers 0. E.g.
 
-\[ I_n =  \left( \begin{array}{cc}
+$$ I_n =  \left( \begin{array}{cc}
 1 & 0  \\
-0 & 1  \end{array} \right) \]
+0 & 1  \end{array} \right) $$
 
 and
 
 $$ A_{mn} I_n = A_{mn} $$
 
 Differences between matrix laws and real number laws
-----
+-------
 
 Matrix multiplication is not commutative:
 
@@ -94,4 +94,95 @@ Gauss-Jordan Method to find inverses
 
 1. Get the augmented matrix into reduced row echelon form.
 
-1. If the RRE form is ol
+1. If the RRE form is $(I_n|B)$ then $B$ is the inverse of $A$.
+
+1.   If the reduced row echelon form is $(R|B)$ where $R$ has a row of zeroes then A is not invertible.
+
+Inverses of 2 by 2 matrices
+--------
+$$ \left( \begin{array}{cc}
+a & b  \\
+c & d  \end{array} \right)^{-1} = \frac{1}{ad-bc} \left( \begin{array}{cc}
+d & -b  \\
+-c & a  \end{array} \right) $$
+
+thus, if $ad-bc = 0$ then the matrix is not invertible. The expression $ad-bc = 0$ is called the *determinent*.
+
+Using Inverses
+------
+
+Use inverses to solve equations requiring division.
+
+$$ 2x + y = 3 $$
+
+$$ -5x -3y =1$$
+
+$$ \left( \begin{array}{cc}
+2 & 1  \\
+-5 & -3  \end{array} \right) \left( \begin{array}{c}
+x  \\
+y  \end{array} \right) = \left( \begin{array}{c}
+3  \\
+1  \end{array} \right) $$
+
+$$ \left( \begin{array}{c}
+x  \\
+y  \end{array} \right) = \left( \begin{array}{cc}
+2 & 1  \\
+-5 & -3  \end{array} \right)^{-1} \left( \begin{array}{c}
+3  \\
+1  \end{array} \right) $$
+
+$$ = \left( \begin{array}{cc}
+3 & 1  \\
+-5 & -3  \end{array} \right) \left( \begin{array}{c}
+3  \\
+1  \end{array} \right) $$
+
+$$ = \left( \begin{array}{c}
+10  \\
+-17  \end{array} \right) $$
+
+If the matrix has no inverse then the system has no solutions, or infinite solutions.
+
+Maple
+----
+
+Use Maple command to enter as lists:
+
+    Matrix([[1,2,3],[4,5,6]])
+
+or enter columns:
+
+    <<1,4>|<2,5>|<3,6>>
+
+or rows:
+
+    M = <<1|2|3>,<4|5|6>>
+
+Zero based index using square brackets $[row,column]$:
+
+    M[2,3] # 5
+
+Can use ranges:
+
+    M[2, 2 .. 3]
+
+Special matrices:
+
+    ZeroMatrix(n);
+    IdentityMatrix(n);
+
+Matrix multiplication:
+
+    3 * M;
+    <<1,4>|<2,5>> . <<1,4>|<2,5>>
+
+Augmentation:
+
+    aug:=<a|b>;
+
+Other functions:
+
+    Determinant(M);
+    Transpose(M);

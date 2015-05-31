@@ -1,16 +1,16 @@
-[Algebra](Algebra)
+[Algebra](Algebra.html)
 
-[Calculus](Calculus)
+[Calculus](Calculus.html)
 
-[Geometry](Geometry)
+[Geometry](Geometry.html)
 
-[Maple](maple)
+[Maple](maple.html)
 
-[NumberTheory](NumberTheory)
+[NumberTheory](NumberTheory.html)
 
-[Statistics](Statistics)
+[Statistics](Statistics.html)
 
-[TI-nspire CX CAS](TI-nspireCXCAS)
+[TI-nspire CX CAS](TI-nspireCXCAS.html)
 
 Links
 ---

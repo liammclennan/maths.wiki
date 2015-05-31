@@ -1,11 +1,4 @@
----
-output:
-  html_document:
-    toc: true
-    theme: united
----
-
-[Statistics](Statistics.html) -> [Inference](Inference.html)
+[Home](Home.html) -> [Statistics](Statistics.html) -> [Inference](Inference.html)
 
 Inference Based on More Than Two Samples
 ====
@@ -71,7 +64,7 @@ The random errors $E_{ij}$ ($value - \mu_i$):
 * Are normally distributed
 * Are independent of each other.
 
-Check with R Commander:  Models -> Graphs -> Basic -> Diagnostic plots
+Check with R Commander:  Models -> Graphs -> Basic Diagnostic plots
 
 Check residuals have same variance by checking the spread of dots in the first graph.
 
