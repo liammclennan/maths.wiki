@@ -32,6 +32,12 @@ or with R (correlation between pairs from two vectors):
 
 ### Infering population correlation from a sample
 
+This is a test to see if the sample correlation coefficient says anything significant about the population. Large (absolute) values or $r$ and large sample sizes contribute to a significant result.
+
+$r$ is the linear correlation coefficient of the sample.
+
+$\rho$ (rho) is the linear correlation coefficient of the population.
+
 Use a hypothesis test. Hypotheses are:
 
 $$ H_0: \rho = 0 $$
@@ -46,6 +52,10 @@ $$ t = \frac{r - \rho}{\sqrt{\frac{1-r^2}{n-2}}} \sim t_{n-2} $$
 ### Using R Commander
 
     Statistics->Summaries->Correlation test
+
+### Assumptions
+
+Both variables should be normally distributed. Check with qq normal plots.
 
 Line of best fit
 ----
@@ -67,7 +77,8 @@ Statistics->Fit models -> Linear regression
 
 or with R
 
-    lm(frame$column ~ frame$othercolumn)
+    m <- lm(frame$column ~ frame$othercolumn)
+    summary(m)
 
 The output includes t values and p values that describe the probability of the linear relationship being significant.
 
@@ -108,7 +119,9 @@ Look for a random scatter in the Residuals vs fitted graph and consider how the 
 
 ### Hypothesis test of slope
 
-To test if the slope equals a certain value
+To test if x can be used to predict y, ie is there a linear relationship, ie is the slope $\ne 0$?
+
+$b$ is the sample slope. $\beta$ is the population slope.
 
 Hypotheses:
 
@@ -160,4 +173,4 @@ Test statistic:
 
 $$ F = \frac{MS(model)}{MSE} = \frac{R^2}{(1-R^2)/(n-2)} \sim F_{1,n-2} $$
 
-$MSE$ is "residual standard error" in R output. $F$ value is shown as "F-statistic". 
+$MSE$ is "residual standard error" in R output. $F$ value is shown as "F-statistic".

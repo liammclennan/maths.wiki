@@ -1,3 +1,5 @@
+[Home](Home.html)
+
 [Polynomial division](http://www.maplesoft.com/support/help/Maple/view.aspx?path=Task/QuoAndRemOfPolynomialDivision)
 
 Useful functions
@@ -77,7 +79,7 @@ When plotting multiple functions without specifying colours, Maple uses the sequ
 Anonymous functions can be plotted, but they have to be applied to be able to specify a range.
 
     plot([(x->x^2)(x),(x->(x-1)^2)(x)], x=-2..2)
-    
+
 ### Plotting Implicit Functions
 
     with(plots, implicitplot)

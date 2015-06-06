@@ -106,7 +106,7 @@ c & d  \end{array} \right)^{-1} = \frac{1}{ad-bc} \left( \begin{array}{cc}
 d & -b  \\
 -c & a  \end{array} \right) $$
 
-thus, if $ad-bc = 0$ then the matrix is not invertible. The expression $ad-bc = 0$ is called the *determinent*.
+thus, if $ad-bc = 0$ then the matrix is not invertible. The expression $ad-bc = 0$ is called the *determinant*.
 
 Using Inverses
 ------
@@ -144,6 +144,133 @@ $$ = \left( \begin{array}{c}
 -17  \end{array} \right) $$
 
 If the matrix has no inverse then the system has no solutions, or infinite solutions.
+
+Determinants
+--------
+
+A single number calculated from a square matrix. An inverse exists if and only if the determinant is $\ne 0$. Only square matrices have determinants and only square matrices have inverses. The linear system has a unique solution if there is an inverse.
+
+Written:
+
+$det(A)$ or $|A|$.
+
+For a 2 x 2 matrix
+
+$$ \left( \begin{array}{cc}
+a & b  \\
+c & d \end{array} \right) $$
+
+the determinant is $ad - bc$. For larger matrices,
+
+$$ det(A) = \sum_{j=1}^n (-1)^{j+1} a_{1j} det(A_{1j}) $$
+
+### Properties of Determinants
+
+* $$ det(A) = det(A^T) $$
+
+*  If you swap two rows (or columns) of a matrix you multiply the determinant by −1
+
+*  If a matrix has a row (or column) or zeros, then its determinant is 0.
+
+*  If a matrix has two identical rows (or two identical columns) then its determinant is 0.
+
+* If you multiply a row (or column) by a scalar, then you multiply the determinant by that scalar.
+
+*  If you add a multiple of one row (or column) to another row (or column respectively) then the determinant is unchanged.
+
+*  The determinant of a (upper or lower) triangular matrix is the product of the diagonal entries.
+
+* If $A$ and $B$ are square matrices then
+
+$$ det(AB) = det(A)det(B) $$
+
+### Finding the determinant of a matrix
+
+Apply row operations ([Gaussian Elemination](http://localhost:4000/LinearSystems.html#gaussian-elemination)) to get to row echelon form.
+
+The determinant is the the product of the diagonal entries (of the echelon form) multiplied by −1
+for every row swap and α for every row operation of the form Ri := αRi.
+
+Cofactors
+----
+
+The *ith*, *jth* cofactor of matrix $A$ is:
+
+$$ -1^{i+j} det(A_{ij}) $$
+
+The $-1^{i+j}$ part is just the sign checkerboard:
+
+$$ \left( \begin{array}{ccc}
++ & - & +  \\
+- & + & - \\
++ & - & + \end{array} \right) $$
+
+Classical Adjoint
+----
+
+The transpose of the matrix of cofactors. Written:
+
+$$ adj(A) $$
+
+This can be used to find the inverse of a matrix by:
+
+$$ A^{-1} = \frac{1}{det(A)} adj(A) $$
+
+Cramer's Rules
+-----
+
+A variable $x_n$ in a system of linear equations with matrix of coefficients $A$ is the ratio of the determinant of the matrix formed by replacing the $n$th column of $A$ with the column of constants, to the determinant of $A$.
+
+Eigenvalues and Eigenvectors
+=======
+
+An **Eigenvalue** $\lambda$ is a scalar such that there is a non zero solution $v$ to the equation:
+
+$$ Av = \lambda v$$
+
+An **Eigenvector** $v$ is a non-zero solution (given $\lambda$) to the equation:
+
+$$ Av = \lambda v$$
+
+The set of all solutions to this equation is called the $\lambda$-eigenspace. I.e. the set of vectors which produce the same value when multiplied by $A$ and $\lambda$ (some Eigenvalue).
+
+E.g.
+
+$$ \left( \begin{array}{cc}
+1 & 2 \\
+1 & 0 \end{array} \right) \left( \begin{array}{c}
+2 \\
+1 \end{array} \right) = \left( \begin{array}{c}
+4 \\
+2 \end{array} \right) = 2 \left( \begin{array}{c}
+2 \\
+1 \end{array} \right) $$
+
+$2$ is an Eigenvalue for $A$. $\left( \begin{array}{c}
+2 \\
+1 \end{array} \right)$ is a 2-Eigenvector.
+
+Calculating Eigenvalues and Eigenvectors
+---------
+
+$$ Av = \lambda v = (A - \lambdaI)v = 0 $$
+
+(0 is the zero matrix)
+
+$\lambda$ is an Eigenvalue if there is more than one solution, therefore if the determinant is 0. Hence the Eigenvalues of a matrix are the solutions of:
+
+$$ det(A - \lambdaI) = 0 $$
+
+This is called the **characteristic equation**. The roots of the characteristic equation are the Eigenvalues.
+
+Calculating Eigenspaces (sets of Eigenvectors)
+------
+
+Once you have an Eigenvalue ($\lambda$) calculate the Eigenvectors for each Eigenvalue.
+
+The λ-eigenspace of a matrix A are the solutions v to the linear system:
+
+$$ (A - \lambdaI)v = 0 $$
 
 Maple
 ----

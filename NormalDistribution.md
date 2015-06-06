@@ -1,5 +1,5 @@
 Normal Distribution
-===
+====
 
 Also called Gaussian distribution. Bell shaped. Described by mean (center) and standard deviation.
 
@@ -38,7 +38,7 @@ Use the normal distribution to find the probability of a variable being less tha
 Use the normal distribution to find the value having a probability that the variable will be less than it of 5%. ie. Probability to value.
 
     qnorm(0.05, mean, sd)
-    
+
 or
 
     qnorm()

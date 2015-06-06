@@ -1,3 +1,5 @@
+[Home](Home.html)
+
 Home screen
 ===
 
@@ -51,3 +53,10 @@ Stats functions:
 or, single variable statistics summary
 
 `menu` -> `statistics` -> `stat calculations` -> `one-variable statistics`
+
+Links
+====
+
+http://mathbits.com/MathBits/TINSection/OpenNpage.htm
+
+[Quick Reference](http://mathbits.com/MathBits/TINSection/Quick%20Reference%20Sheet%20Nspire.pdf)

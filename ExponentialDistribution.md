@@ -1,11 +1,13 @@
+[Statistics](Statistics.html)
+
 Exponential Distribution
-====
+=====
 
 Waiting interval between two successes in a Poisson distribution has an exponential distribution.
 
 Or, how long something lasts for where the chance of failure at any instant stays the same. (bull riding?)
 
-$\alpha = \text{average number per unit of time} \therefore \frac{1}{a} = \text{average time}$
+$\alpha =$ average number per unit of time $\therefore \frac{1}{a} =$ average time
 
 $$ P(X \leq x) = 1 - e^{-\alpha t} $$
 
@@ -17,4 +19,4 @@ $$ P(X \leq x) = 1 - e^{-\alpha t} $$
 
 ### Memoryless property
 
-The exponential distribution has the memoryless property, meaning that any time already waited does not effect the probability of an event occuring in the next $t$ units of time. 
+The exponential distribution has the memoryless property, meaning that any time already waited does not effect the probability of an event occuring in the next $t$ units of time.

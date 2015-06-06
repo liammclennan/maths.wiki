@@ -133,12 +133,3 @@ Useful packages:
     GaussianElimination(aug)
     BackwardSubstitute(C)
     ReducedRowEchelonForm(aug)
-
-Determinants
----------
-
-The value that determines if a system of linear equations has a unique solution. For $2*2$ matrices it is $ad -bc$. Only exists for square matrices.
-
-Written $|A|$ or $det(A)$.
-
-$$ det(A) = \sum_{j=1}^n (-1)^{j+1} a_{1j} det(A_{1j}) $$

@@ -8,11 +8,11 @@ i.e. the probability of event `E` is the # of outcomes that belong to the event 
 
 The complement of an event `A` is the rest of the sample space:
 
-$ \bar{A} = S - A $
+$\bar{A} = S - A$
 
-$ P(\bar{A}) = 1 - P(A) $
+$P(\bar{A}) = 1 - P(A)$
 
-$ P(A) + P(\bar{A}) = P(S) = 1 $
+$P(A) + P(\bar{A}) = P(S) = 1$
 
 i.e. The event `A` or its compliment must always happen. So it has the same probability as the sample space, which is `1`.
 
