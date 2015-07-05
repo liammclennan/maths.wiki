@@ -142,7 +142,7 @@ $$ \frac{\text{row total} * \text{column total}}{\text{grand total}} $$
 
 2. Apply test statistic
 
-$$ \chi^2 = \sum \frac{observed^2}{expected} -N \sim \chi^2_{(r-1)*(c-1),\alpha} $$
+$$ \chi^2 = \sum \frac{observed^2}{expected} -N \sim \chi^2_{(r-1) * (c-1),\alpha} $$
 
 > $df$ is rows - 1 * columns - 1.
 

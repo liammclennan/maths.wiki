@@ -1,5 +1,5 @@
 Inference Based on One Sample
-====
+=====
 
 For quantitative data focus is on $\mu$ (the mean of the population).
 
@@ -56,9 +56,9 @@ $$ Z = \frac{\hat{p} - p}{\sqrt{\frac{p(1-p)}{n}}} \sim N(0,1) $$
 
 ### Conditions for inference
 
-* The data used for the estimate are an SRS from the population 
+* The data used for the estimate are an SRS from the population
 studied
-* if $np > 5$ and $n(1-p) > 5$ then (using Central Limit Theorem) Z has approximately a N(0,1) distribution. 
+* if $np > 5$ and $n(1-p) > 5$ then (using Central Limit Theorem) Z has approximately a N(0,1) distribution.
 
 
 <script>
@@ -88,4 +88,3 @@ Example from slides:
     sample estimates:
     p
     0.274
-    

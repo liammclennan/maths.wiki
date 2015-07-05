@@ -1,20 +1,14 @@
 var exec = require('child_process').exec,
-    watch = require('./watchn').watch;
-
-var express = require('express'),
-app = express(),
-port = process.env.PORT || 4000;
+    express = require('express'),
+    watchr = require('watchr'),
+    app = express();
 
 app.use(express.static(__dirname + '/'));
-app.listen(port);
+app.listen(process.env.PORT || 4000);
 
 exec('node snap/snap.js .', function (error, stdout, stderr) {
 });
 
-var watchr = require('watchr');
-
-// Watch a directory or file
-console.log('Watch our paths');
 watchr.watch({
     path: './',
     listeners: {

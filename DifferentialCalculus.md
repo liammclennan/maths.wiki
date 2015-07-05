@@ -1,3 +1,8 @@
+[Calculus](Calculus.html)
+
+Differential Calculus
+====
+
 The derivative is the instantaneous rate of change of a function at a point. Also, the slope of the line tangent to that point.
 
 The derivative (at a point) is the limit of `Δy/Δx` as the range `Δx` becomes arbitrarily small.
@@ -60,9 +65,7 @@ A>>> $$ (\frac{u}{v})' = \frac{vu' - v'u}{v^2} $$ <<<
 
 ### Chain Rule
 
-<img src="http://latex.codecogs.com/gif.latex?%5Cfrac%7Bd%7D%7Bdx%7D%20f%28g%28x%29%29%20%3D%20f%27%28g%28x%29%29g%27%28x%29"/>
-
-> \frac{d}{dx} f(g(x)) = f'(g(x))g'(x)
+$$\frac{d}{dx} f(g(x)) = f'(g(x))g'(x) $$
 
 <script type="flashcard">
 Q>>> $$ \frac{d}{dx} f(g(x)) = ? $$ <<<

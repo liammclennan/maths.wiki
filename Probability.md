@@ -1,3 +1,6 @@
+Probability
+=====
+
 An `outcome` is a result of an `experiment`. The `sample space (S)` is the set of all possible outcomes. An `event` is a subset of the `sample space (S)`.
 
 If all outcomes of an experiment are equally likely then:

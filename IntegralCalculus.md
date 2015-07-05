@@ -1,3 +1,5 @@
+[Calculus](Calculus.html)
+
 Integral Calculus
 ===
 
@@ -51,14 +53,14 @@ A>>> $$ ln|x| + C $$ <<<
 
 $$ \int_a^b f(x) dx = - \int_{b}^{a} f(x) dx $$
 
-Definite integrals are the signed area under the curve. Area above the x axis is positive, area below the x axis is negative. Thus, $\int_a^b sin(x) dx = 0$. 
+Definite integrals are the signed area under the curve. Area above the x axis is positive, area below the x axis is negative. Thus, $\int_a^b sin(x) dx = 0$.
 
 Fundamental Theorem of Calculus
 ----
 
-Part 1: 
+Part 1:
 
-Integration and differentiation are inverse operations. The derivative of an integral of a function, gives the function. 
+Integration and differentiation are inverse operations. The derivative of an integral of a function, gives the function.
 
 Part 2:
 
@@ -76,9 +78,9 @@ $\int_{-a}^a$ of an odd function is $0$.
 Warnings
 ---
 
-* Only works over continuous intervals. 
+* Only works over continuous intervals.
 
-* Area under the curve is signed, so questions asking for the area between the curve and the x-axis have to be split at x intercepts. Then sum the absolute values of the individual areas. 
+* Area under the curve is signed, so questions asking for the area between the curve and the x-axis have to be split at x intercepts. Then sum the absolute values of the individual areas.
 
 Substitution Method
 ----
@@ -89,11 +91,11 @@ The basic procedure:
 
 1. Differentiate $u$ to get $\frac{du}{dx}$. Make $dx$ the subject of the equasion.
 
-1. Substitute everything to get rid of $x$s. 
+1. Substitute everything to get rid of $x$s.
 
-1. Do the new integral, or do another substitution. 
+1. Do the new integral, or do another substitution.
 
-1. Replace $u$ by its value to get back to a function of $x$. 
+1. Replace $u$ by its value to get back to a function of $x$.
 
 > NOTE: Don't forget to add the constant of integration ($+ C$).
 
@@ -103,12 +105,12 @@ Maple Integration
 ### Indefinite Integration:
 
     f1 := x^7-4*x^3+3;
-                              7      3    
+                              7      3
                              x  - 4 x  + 3
     r1 := int(f1, x);
-                            1  8    4      
+                            1  8    4
                             - x  - x  + 3 x
-                            8              
+                            8
 
 ### Definite Integration
 
@@ -118,19 +120,19 @@ $$ \int_1^2 \frac{1}{(x+3)^3} + \frac{1}{x} dx $$
                              1       1
                           -------- + -
                                  3   x
-                          (x + 3)     
-                          
+                          (x + 3)
+
     r2 := int(f2, x = 1 .. 2);
-                               9         
+                               9
                               --- + ln(2)
-                              800        
-                              
+                              800
+
 Numerical Approximation
 ------
 
 Not all integrals can be evaluated. In other cases we use numerical approximation, usually by dividing the area into $n$ fixed width panels.
 
-The area of each panel can be approximated by considering them as rectangles or trapezoids. 
+The area of each panel can be approximated by considering them as rectangles or trapezoids.
 
 ### Trapezoidal Rule
 
@@ -142,9 +144,6 @@ $$ \int_a^b f(x) \: dx \approx \frac{b-a}{2n} \sum_{k=1}^n (f(x_{k+1}) + f(x_k))
 
 ### Simpson's Rule
 
-Uses quadratic polynomials to approximate the integral of a function, compared to the straight lines used by the Trapezoidal Rule. 
+Uses quadratic polynomials to approximate the integral of a function, compared to the straight lines used by the Trapezoidal Rule.
 
 $$ \int_a^b f(x) \: dx \approx \frac{b-a}{6}(f(a) + 4f(\frac{a+b}{2}) + f(b)) $$
-
-
-

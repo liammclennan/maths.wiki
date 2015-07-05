@@ -1,3 +1,6 @@
+Random Variables
+=======
+
 A experiment outcome that cannot be known in advance. E.g.
 
 Experiment:       Toss coin 10 times

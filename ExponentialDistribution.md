@@ -9,7 +9,7 @@ Or, how long something lasts for where the chance of failure at any instant stay
 
 $\alpha =$ average number per unit of time $\therefore \frac{1}{a} =$ average time
 
-$$ P(X \leq x) = 1 - e^{-\alpha t} $$
+$$ P(T \leq t) = 1 - e^{-\alpha t} $$
 
 ### Using R
 

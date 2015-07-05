@@ -1,5 +1,5 @@
 Confidence Intervals
------
+------
 
 Confidence intervals state how trustworthy our inferences about a population are.
 
@@ -25,7 +25,7 @@ Where `margin of error` is:
 
 $$ Z^* \frac{\sigma}{\sqrt{n}}$$
 
-$Z^*$ is whatever the critical value is. The other factor is the **standard error** (denominator of the test statistic). 
+$Z^*$ is whatever the critical value is. The other factor is the **standard error** (denominator of the test statistic).
 
 ### Confidence Interval with $\sigma$ is unknown
 
@@ -79,5 +79,5 @@ Sample Size for Required Margin of Error (Qualitative Data)
 $$ n = (\frac{z^*}{m})^2 p(1-p) $$
 
 ### Confidence Intervals for 2 Samples
- 
+
 If 0 is in interval, then there is no significant differences in the groups

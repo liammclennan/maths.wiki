@@ -87,8 +87,7 @@ Rules:
 * The inverse matrix (if it exists) is unique.
 * If $A$ and $B$ are invertible then $AB$ is invertible.
 
-Gauss-Jordan Method to find inverses
---------------
+### Gauss-Jordan Method to find inverses
 
 1. Augment $A$ with $I_n$ to get $(A|I_n)$.
 
@@ -98,8 +97,8 @@ Gauss-Jordan Method to find inverses
 
 1.   If the reduced row echelon form is $(R|B)$ where $R$ has a row of zeroes then A is not invertible.
 
-Inverses of 2 by 2 matrices
---------
+### Inverses of 2 by 2 matrices
+
 $$ \left( \begin{array}{cc}
 a & b  \\
 c & d  \end{array} \right)^{-1} = \frac{1}{ad-bc} \left( \begin{array}{cc}
@@ -108,8 +107,7 @@ d & -b  \\
 
 thus, if $ad-bc = 0$ then the matrix is not invertible. The expression $ad-bc = 0$ is called the *determinant*.
 
-Using Inverses
-------
+### Using Inverses
 
 Use inverses to solve equations requiring division.
 

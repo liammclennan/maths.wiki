@@ -1,3 +1,6 @@
+Descriptive statistics
+======
+
 Population
 ---
 
@@ -52,9 +55,7 @@ Measures of central location
 
 ### Mean
 
-<img src="img/average.gif"/>
-
-    \bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i
+$$ \bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i $$
 
 ### Median
 
@@ -74,11 +75,9 @@ http://en.wikipedia.org/wiki/Standard_deviation#Basic_examples
 
 ### Sample Variance
 
-Written `s^2`. The sum or the squared differences of each item from the mean, divided by `n` (for population) or `n-1` (for sample). The standard deviation squared.
+Written $s^2$. The sum or the squared differences of each item from the mean, divided by `n` (for population) or `n-1` (for sample). The standard deviation squared.
 
-<img src="http://latex.codecogs.com/gif.latex?s%5E2%20%3D%20%5Cfrac%7B1%7D%7Bn-1%7D%5Csum_%7Bi%3D1%7D%5En%20%28x_i%20-%20%5Cbar%7Bx%7D%29%5E2"/>
-
-    s^2 = \frac{1}{n-1}\sum_{i=1}^n (x_i - \bar{x})^2
+$$ s^2 = \frac{1}{n-1}\sum_{i=1}^n (x_i - \bar{x})^2 $$
 
 <script>
 Q>>> What is the formula for sample variance? <<<
@@ -89,9 +88,7 @@ A>>> SampleVariance $$ = s^2 = \frac{1}{n-1}\sum_{i=1}^n (x_i - \bar{x})^2 $$ <<
 
 A convention that informs the reader how variable the observed mean is as an estimate of the true mean.
 
-<img src="http://latex.codecogs.com/gif.latex?SE_%7B%5Cbar%7Bx%7D%7D%20%3D%20%5Cfrac%7Bs%7D%7B%5Csqrt%7Bn%7D%7D"/>
-
-    SE_{\bar{x}} = \frac{s}{\sqrt{n}}
+$$ SE_{\bar{x}} = \frac{s}{\sqrt{n}} $$
 
 <script>
 Q>>> What is the equasion for `Standard error of the mean`? <<<
@@ -112,9 +109,7 @@ Largest observation - smallest observation.
 
 CV. In probability theory and statistics, the coefficient of variation (CV) is a standardized measure of dispersion of a probability distribution or frequency distribution. It is defined as the ratio of the standard deviation to the mean.
 
-<img src="http://latex.codecogs.com/gif.latex?%5Cfrac%7Bs%7D%7B%5Cbar%7Bx%7D%7D" />
-
-    \frac{s}{\bar{x}}
+$$ \frac{s}{\bar{x}} $$
 
 <script>
 Q>>> What is the equasion for `Coefficient of variation`? <<<
