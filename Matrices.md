@@ -143,6 +143,11 @@ $$ = \left( \begin{array}{c}
 
 If the matrix has no inverse then the system has no solutions, or infinite solutions.
 
+Singular Matrix
+------
+
+A square matrix that is not invertible is called `singular` or `degenerate`.
+
 Determinants
 --------
 
@@ -160,7 +165,9 @@ c & d \end{array} \right) $$
 
 the determinant is $ad - bc$. For larger matrices,
 
-$$ det(A) = \sum_{j=1}^n (-1)^{j+1} a_{1j} det(A_{1j}) $$
+$$ det(A) = \sum_{j=1}^n (-1)^{i+j} a_{ij} det(A_{ij}) $$
+
+That is, the determinant is the sum or the products of the matrix element and its cofactor, for every element in a row (or column). $i$ is the row, $j$ is the column and $n$ is the number of columns.
 
 ### Properties of Determinants
 
@@ -184,10 +191,16 @@ $$ det(AB) = det(A)det(B) $$
 
 ### Finding the determinant of a matrix
 
-Apply row operations ([Gaussian Elemination](http://localhost:4000/LinearSystems.html#gaussian-elemination)) to get to row echelon form.
+For 2x2 matrix use $det(A) = ad - bc$.
+
+For larger matrices apply row operations ([Gaussian Elemination](http://localhost:4000/LinearSystems.html#gaussian-elemination)) to get to upper or lower triangular matrix form.
 
 The determinant is the the product of the diagonal entries (of the echelon form) multiplied by −1
 for every row swap and α for every row operation of the form Ri := αRi.
+
+or
+
+Use cofactor expansion for a row or column.
 
 Cofactors
 ----

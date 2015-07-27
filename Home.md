@@ -12,6 +12,8 @@
 
 [TI-nspire CX CAS](TI-nspireCXCAS.html)
 
+[Transcendental Functions](TranscendentalFunctions.html)
+
 Links
 ---
 

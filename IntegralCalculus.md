@@ -147,3 +147,53 @@ $$ \int_a^b f(x) \: dx \approx \frac{b-a}{2n} \sum_{k=1}^n (f(x_{k+1}) + f(x_k))
 Uses quadratic polynomials to approximate the integral of a function, compared to the straight lines used by the Trapezoidal Rule.
 
 $$ \int_a^b f(x) \: dx \approx \frac{b-a}{6}(f(a) + 4f(\frac{a+b}{2}) + f(b)) $$
+
+Integration By Parts
+------------------
+
+Reverses the product rule. Given a product integral,
+
+$$ \int uv' \: dx = uv - \int u'v \: dx $$
+
+As multiplication is commutative we can choose which factor is $u$ and which $v'$.
+
+Advice on choosing $u$ and $v'$:
+
+* must be able to integrate $v'$
+* must be able to differentiate $u$
+* it helps if $u'$ is simpler than $u$
+* it helps if $v$ is simpler than $v'$
+
+Integrals of trigonometric functions
+---------
+
+Use trig identities to make the expression easier to integrate.
+
+Trigonometric substitutions
+----------
+
+Substitute trig functions to use trig identities to make the expression easier to integrate.
+
+Integrals of Rational Functions
+--------------
+
+Make a simpler expression by partial fraction decomposition. I.e. split the denominator to convert a product to a sum.
+
+### Partial Fraction Decomposition
+
+Split the denominator and create a sum of fractions, with variables for the numerators.
+
+If the numerator is a higher order polynomial than the denominator start with long division.
+
+$$ \frac{1}{(x-2)(x-5)} = \frac{A}{x-2} + \frac{B}{x-5} $$
+
+Do the sum:
+
+$$ A(x-5) + B(x-2) = 1 $$
+$$ (A+B)x + (-5A-2B) = 1 $$
+
+therefore:
+
+$A+B = 0$ and $-5A-2B=1$ and
+
+$$\frac{1}{(x-2)(x-5)}= \frac{1}{3} * (\frac{-1}{x-2} + \frac{1}{x-5})$$

@@ -244,6 +244,12 @@
 <li><a href="#trapezoidal-rule">Trapezoidal Rule</a></li>
 <li><a href="#simpsons-rule">Simpson's Rule</a></li>
 </ul></li>
+<li><a href="#integration-by-parts">Integration By Parts</a></li>
+<li><a href="#integrals-of-trigonometric-functions">Integrals of trigonometric functions</a></li>
+<li><a href="#trigonometric-substitutions">Trigonometric substitutions</a></li>
+<li><a href="#integrals-of-rational-functions">Integrals of Rational Functions</a><ul>
+<li><a href="#partial-fraction-decomposition">Partial Fraction Decomposition</a></li>
+</ul></li>
 </ul></li>
 </ul>
 </div>
@@ -338,5 +344,31 @@ r2 := int(f2, x = 1 .. 2);
 <h3 id="simpsons-rule">Simpson's Rule</h3>
 <p>Uses quadratic polynomials to approximate the integral of a function, compared to the straight lines used by the Trapezoidal Rule.</p>
 <p><span class="LaTeX">$$ \int_a^b f(x) \: dx \approx \frac{b-a}{6}(f(a) + 4f(\frac{a+b}{2}) + f(b)) $$</span></p>
+<h2 id="integration-by-parts">Integration By Parts</h2>
+<p>Reverses the product rule. Given a product integral,</p>
+<p><span class="LaTeX">$$ \int uv&#39; \: dx = uv - \int u&#39;v \: dx $$</span></p>
+<p>As multiplication is commutative we can choose which factor is <span class="LaTeX">$u$</span> and which <span class="LaTeX">$v&#39;$</span>.</p>
+<p>Advice on choosing <span class="LaTeX">$u$</span> and <span class="LaTeX">$v&#39;$</span>:</p>
+<ul>
+<li>must be able to integrate <span class="LaTeX">$v&#39;$</span></li>
+<li>must be able to differentiate <span class="LaTeX">$u$</span></li>
+<li>it helps if <span class="LaTeX">$u&#39;$</span> is simpler than <span class="LaTeX">$u$</span></li>
+<li>it helps if <span class="LaTeX">$v$</span> is simpler than <span class="LaTeX">$v&#39;$</span></li>
+</ul>
+<h2 id="integrals-of-trigonometric-functions">Integrals of trigonometric functions</h2>
+<p>Use trig identities to make the expression easier to integrate.</p>
+<h2 id="trigonometric-substitutions">Trigonometric substitutions</h2>
+<p>Substitute trig functions to use trig identities to make the expression easier to integrate.</p>
+<h2 id="integrals-of-rational-functions">Integrals of Rational Functions</h2>
+<p>Make a simpler expression by partial fraction decomposition. I.e. split the denominator to convert a product to a sum.</p>
+<h3 id="partial-fraction-decomposition">Partial Fraction Decomposition</h3>
+<p>Split the denominator and create a sum of fractions, with variables for the numerators.</p>
+<p>If the numerator is a higher order polynomial than the denominator start with long division.</p>
+<p><span class="LaTeX">$$ \frac{1}{(x-2)(x-5)} = \frac{A}{x-2} + \frac{B}{x-5} $$</span></p>
+<p>Do the sum:</p>
+<p><span class="LaTeX">$$ A(x-5) + B(x-2) = 1 $$</span> <span class="LaTeX">$$ (A+B)x + (-5A-2B) = 1 $$</span></p>
+<p>therefore:</p>
+<p><span class="LaTeX">$A+B = 0$</span> and <span class="LaTeX">$-5A-2B=1$</span> and</p>
+<p><span class="LaTeX">$$\frac{1}{(x-2)(x-5)}= \frac{1}{3} * (\frac{-1}{x-2} + \frac{1}{x-5})$$</span></p>
 </body>
 </html>
