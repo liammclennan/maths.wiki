@@ -244,11 +244,16 @@
 <li><a href="#trapezoidal-rule">Trapezoidal Rule</a></li>
 <li><a href="#simpsons-rule">Simpson's Rule</a></li>
 </ul></li>
-<li><a href="#integration-by-parts">Integration By Parts</a></li>
+<li><a href="#integration-by-parts">Integration By Parts</a><ul>
+<li><a href="#with-maple">With Maple</a></li>
+</ul></li>
 <li><a href="#integrals-of-trigonometric-functions">Integrals of trigonometric functions</a></li>
 <li><a href="#trigonometric-substitutions">Trigonometric substitutions</a></li>
 <li><a href="#integrals-of-rational-functions">Integrals of Rational Functions</a><ul>
 <li><a href="#partial-fraction-decomposition">Partial Fraction Decomposition</a></li>
+<li><a href="#case-1-denominator-is-a-product-of-distinct-linear-factors">Case 1 Denominator is a product of distinct linear factors</a></li>
+<li><a href="#case-2-denominator-is-a-product-of-linear-factors-some-of-which-are-repeated">Case 2 Denominator is a product of linear factors, some of which are repeated</a></li>
+<li><a href="#case-3-denominator-contains-irreducible-quadratic-factors-none-of-which-is-repeated">Case 3 Denominator contains irreducible quadratic factors, none of which is repeated</a></li>
 </ul></li>
 </ul></li>
 </ul>
@@ -355,8 +360,22 @@ r2 := int(f2, x = 1 .. 2);
 <li>it helps if <span class="LaTeX">$u&#39;$</span> is simpler than <span class="LaTeX">$u$</span></li>
 <li>it helps if <span class="LaTeX">$v$</span> is simpler than <span class="LaTeX">$v&#39;$</span></li>
 </ul>
+<h3 id="with-maple">With Maple</h3>
+<pre><code>intparts(f, u)</code></pre>
+<p>f - expression of the form Int(u*dv, x)</p>
+<p>u - factor of the integrand to be differentiated</p>
+<pre><code>eq := Int(theta^2*sin(2*theta),theta);
+eq1 := intparts(eq,theta^2);
+eq2 := intparts(eq1,theta);
+eq3 := value(eq2);</code></pre>
 <h2 id="integrals-of-trigonometric-functions">Integrals of trigonometric functions</h2>
 <p>Use trig identities to make the expression easier to integrate.</p>
+<p><span class="LaTeX">$sin^2\theta + cos^2\theta = 1$</span> is useful.</p>
+<p>Integrals of the form</p>
+<p><span class="LaTeX">$$ \int_{-\pi}^{\pi} sin(nx) cos(mx) \: dx $$</span></p>
+<p>can be simplified using the identities:</p>
+<p><span class="LaTeX">$$ 2sin(A)cos(B) = sin(A+B) + sin(A-B)
+ 2cos(A)cos(B) = cos(A+B) + cos(A-B) $$</span> <span class="LaTeX">$$ 2sin(A)sin(B) = cos(A-B) - cos(A+B) $$</span></p>
 <h2 id="trigonometric-substitutions">Trigonometric substitutions</h2>
 <p>Substitute trig functions to use trig identities to make the expression easier to integrate.</p>
 <h2 id="integrals-of-rational-functions">Integrals of Rational Functions</h2>
@@ -364,11 +383,21 @@ r2 := int(f2, x = 1 .. 2);
 <h3 id="partial-fraction-decomposition">Partial Fraction Decomposition</h3>
 <p>Split the denominator and create a sum of fractions, with variables for the numerators.</p>
 <p>If the numerator is a higher order polynomial than the denominator start with long division.</p>
+<h3 id="case-1-denominator-is-a-product-of-distinct-linear-factors">Case 1 Denominator is a product of distinct linear factors</h3>
 <p><span class="LaTeX">$$ \frac{1}{(x-2)(x-5)} = \frac{A}{x-2} + \frac{B}{x-5} $$</span></p>
 <p>Do the sum:</p>
 <p><span class="LaTeX">$$ A(x-5) + B(x-2) = 1 $$</span> <span class="LaTeX">$$ (A+B)x + (-5A-2B) = 1 $$</span></p>
 <p>therefore:</p>
 <p><span class="LaTeX">$A+B = 0$</span> and <span class="LaTeX">$-5A-2B=1$</span> and</p>
 <p><span class="LaTeX">$$\frac{1}{(x-2)(x-5)}= \frac{1}{3} * (\frac{-1}{x-2} + \frac{1}{x-5})$$</span></p>
+<h3 id="case-2-denominator-is-a-product-of-linear-factors-some-of-which-are-repeated">Case 2 Denominator is a product of linear factors, some of which are repeated</h3>
+<p>This is the case of <span class="LaTeX">$\frac{R(x)}{x^a \cdot y^b}$</span>.</p>
+<p>Include a term for <span class="LaTeX">$1..a$</span> and <span class="LaTeX">$1..b$</span> ie.</p>
+<p><span class="LaTeX">$$ \frac{A}{x} + ... + \frac{B}{x^a} + \frac{C}{y} + ... + \frac{D}{y^b} $$</span></p>
+<h3 id="case-3-denominator-contains-irreducible-quadratic-factors-none-of-which-is-repeated">Case 3 Denominator contains irreducible quadratic factors, none of which is repeated</h3>
+<p>The partial fraction numerators <em>must be the most general polynomial of lower degree than the denominator</em>. If the denominator is quadratic then the numerator will be linear. E.g.</p>
+<p><span class="LaTeX">$$ \frac{x+1}{x(x^2 + 1)} = \frac{A}{x} + \frac{Bx + C}{x^2+1} $$</span></p>
+<p>Use <span class="LaTeX">$Ax + B$</span> for the numerator of terms instead of <span class="LaTeX">$A$</span> ie.</p>
+<p><span class="LaTeX">$$ \frac{R(x)}{(x^2 + 1)x} = \frac{A}{x} + \frac{Bx + C}{x^2 + 1} $$</span></p>
 </body>
 </html>

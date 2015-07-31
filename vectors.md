@@ -1,0 +1,110 @@
+Vectors
+====
+
+$\mathbb{R}^n$ describes a vector of $n$ real numbers. Vectors can be *rows* or *columns*. A row vector corresponds (somewhat) to a $1 * n$ matrix. A column vector corresponds to a $n * 1$ vector.
+
+Addition
+---------------
+
+* Vectors must be the same size.
+* Add corresponding positions.
+* ie. same as matrices.
+
+Subtraction
+--------
+
+Add the *negative vector* (vector with the same magnitude but in the opposite direction).
+
+
+Scalar multiplication
+------------------
+
+* Multiply each item by the scalar value.
+* ie. same as matrices.
+
+Norm (magnitude/length) of a vector
+--------
+
+Determined by pythagora's theorem.
+
+$$ ||u|| = \sqrt{{u_1}^2 + {u_2}^2 + ... + {u_n}^2} $$
+
+Observation: $||u|| = u . u$
+
+Distance between vectors
+--------
+
+Distance between vectors $u$ and $v$ can be defined as the distance between their *terminal points* if their *initial points* are set equal. It is the *norm* of their differences.
+
+$$ d(u,v) = ||u-v|| = \sqrt{({u_1}-{v_1})^2 + ... + ({u_n}-{v_n})^2} $$
+
+Unit vector
+-----------
+
+Vector of length $1$ ($||u|| = 1$).
+
+To find a unit vector in the direction of $v$:
+
+$$ u = \frac{v}{\Vertv\Vert} $$
+
+Vector products (Euclidean inner product or dot product)
+----------
+
+$$ u . v = u_{1}v_{1} + ... + u_{n}v_{n} $$
+
+Can be thought of as matrix multiplication as, $u^t . v$.
+
+Vector products are:
+
+* commutative
+* distributive
+* orthogonal if $u . v = 0$
+
+Cross product
+------
+
+Written $u \: x \: v$. Only defined for vectors in 3-space. The result is a vector in 3-space. To find:
+
+1. form the matrix
+
+$$ \left( \begin{array}{ccc}
+{u_1} & {u_2} & {u_3} \\
+{v_1} & {v_2} & {v_3} \end{array} \right) $$
+
+2. the first value is the determinant of the 2nd and 3rd columns.
+
+3. the second value is $-1 x$ the determinant of the 1st and 3rd columns.
+
+4. the third value is the determinant of the 1st and 2nd columns.
+
+The cross product $u \: x \: v$ is orthogonal to both $u$ and $v$.
+
+Geometric Vectors
+------
+
+Have direction and magnitude. Start and end are called *initial point* and *terminal point*.
+
+The vector with initial point $A$ and terminal point $B$ can be written:
+
+$$ v = \vec{AB} $$
+
+Vectors with the same length and direction are said to be *equivalent* and *equal*, even if they are in different positions.
+
+The components of vector $v$ are the coordinates of its *terminal point* when the *initial point* is the origin of the coordinate system.
+
+The *components* of a vector $\vec{AB}$ where $A=(a_1,a_2)$ and $B=(b_1,b_2)$ are $(b_1 - a_1, b_2 - a_2)$.
+
+### Zero Vector
+
+The vector with length $0$. Has no direction.
+
+Angles Between Vectors
+-----------
+
+The angle ($\theta$) between the vectors $u$ and $v$ is:
+
+$$ \theta = cos^{-1}(\frac{u \cdot v}{\Vert u \Vert \Vert v \Vert}) $$
+
+If $u \cdot v > 0$ then $u$ and $v$ make an acute angle.
+
+If $u \cdot v < 0$ then $u$ and $v$ make an obtuse angle.

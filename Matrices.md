@@ -8,6 +8,7 @@ Matrices
 ====
 
 [Linear Systems](LinearSystems.html)
+[Vectors](vectors.html)
 
 Transpose
 ------
@@ -191,16 +192,10 @@ $$ det(AB) = det(A)det(B) $$
 
 ### Finding the determinant of a matrix
 
-For 2x2 matrix use $det(A) = ad - bc$.
-
-For larger matrices apply row operations ([Gaussian Elemination](http://localhost:4000/LinearSystems.html#gaussian-elemination)) to get to upper or lower triangular matrix form.
+Apply row operations ([Gaussian Elemination](http://localhost:4000/LinearSystems.html#gaussian-elemination)) to get to upper or lower triangular matrix form.
 
 The determinant is the the product of the diagonal entries (of the echelon form) multiplied by −1
 for every row swap and α for every row operation of the form Ri := αRi.
-
-or
-
-Use cofactor expansion for a row or column.
 
 Cofactors
 ----

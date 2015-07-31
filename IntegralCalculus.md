@@ -164,10 +164,39 @@ Advice on choosing $u$ and $v'$:
 * it helps if $u'$ is simpler than $u$
 * it helps if $v$ is simpler than $v'$
 
+### With Maple
+
+```
+intparts(f, u)
+```
+
+f - expression of the form Int(u*dv, x)
+
+u - factor of the integrand to be differentiated
+
+```
+eq := Int(theta^2*sin(2*theta),theta);
+eq1 := intparts(eq,theta^2);
+eq2 := intparts(eq1,theta);
+eq3 := value(eq2);
+```
+
 Integrals of trigonometric functions
 ---------
 
 Use trig identities to make the expression easier to integrate.
+
+$sin^2\theta + cos^2\theta = 1$ is useful.
+
+Integrals of the form
+
+$$ \int_{-\pi}^{\pi} sin(nx) cos(mx) \: dx $$
+
+can be simplified using the identities:
+
+$$ 2sin(A)cos(B) = sin(A+B) + sin(A-B)
+ 2cos(A)cos(B) = cos(A+B) + cos(A-B) $$
+$$ 2sin(A)sin(B) = cos(A-B) - cos(A+B) $$
 
 Trigonometric substitutions
 ----------
@@ -185,6 +214,8 @@ Split the denominator and create a sum of fractions, with variables for the nume
 
 If the numerator is a higher order polynomial than the denominator start with long division.
 
+### Case 1 Denominator is a product of distinct linear factors
+
 $$ \frac{1}{(x-2)(x-5)} = \frac{A}{x-2} + \frac{B}{x-5} $$
 
 Do the sum:
@@ -197,3 +228,22 @@ therefore:
 $A+B = 0$ and $-5A-2B=1$ and
 
 $$\frac{1}{(x-2)(x-5)}= \frac{1}{3} * (\frac{-1}{x-2} + \frac{1}{x-5})$$
+
+### Case 2 Denominator is a product of linear factors, some of which are repeated
+
+This is the case of $\frac{R(x)}{x^a \cdot y^b}$.
+
+Include a term for $1..a$ and $1..b$ ie.
+
+$$ \frac{A}{x} + ... + \frac{B}{x^a} + \frac{C}{y} + ... + \frac{D}{y^b} $$
+
+### Case 3 Denominator contains irreducible quadratic factors, none of which is repeated
+
+The partial fraction numerators *must be
+the most general polynomial of lower degree than the denominator*. If the denominator is quadratic then the numerator will be linear. E.g.
+
+$$ \frac{x+1}{x(x^2 + 1)} = \frac{A}{x} + \frac{Bx + C}{x^2+1} $$
+
+Use $Ax + B$ for the numerator of terms instead of $A$ ie.
+
+$$ \frac{R(x)}{(x^2 + 1)x} = \frac{A}{x} + \frac{Bx + C}{x^2 + 1} $$
