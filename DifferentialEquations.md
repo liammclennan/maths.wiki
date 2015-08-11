@@ -34,6 +34,10 @@ $$ f'(x) = xf(x) $$
 
 for all $x$ in some interval.
 
+### Solve on TI-nspire
+
+`deSolve(y'=y^2,x,y)`
+
 ### Solve initial value problems
 
 1. Solve the differential equation to an implicit or explicit function.

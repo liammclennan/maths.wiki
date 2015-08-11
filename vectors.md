@@ -1,6 +1,8 @@
 Vectors
 ====
 
+[Vector Spaces](VectorSpaces.html)
+
 $\mathbb{R}^n$ describes a vector of $n$ real numbers. Vectors can be *rows* or *columns*. A row vector corresponds (somewhat) to a $1 * n$ matrix. A column vector corresponds to a $n * 1$ vector.
 
 Addition
@@ -21,6 +23,8 @@ Scalar multiplication
 
 * Multiply each item by the scalar value.
 * ie. same as matrices.
+
+If one vector is a scalar multiple of another then they are *collinear* and *parallel*.
 
 Norm (magnitude/length) of a vector
 --------
@@ -45,7 +49,7 @@ Vector of length $1$ ($||u|| = 1$).
 
 To find a unit vector in the direction of $v$:
 
-$$ u = \frac{v}{\Vertv\Vert} $$
+$$ u = \frac{v}{\Vert v \Vert} $$
 
 Vector products (Euclidean inner product or dot product)
 ----------
@@ -79,6 +83,8 @@ $$ \left( \begin{array}{ccc}
 
 The cross product $u \: x \: v$ is orthogonal to both $u$ and $v$.
 
+Two vectors are parallel if their cross product is zero. $u x v = 0$.
+
 Geometric Vectors
 ------
 
@@ -108,3 +114,34 @@ $$ \theta = cos^{-1}(\frac{u \cdot v}{\Vert u \Vert \Vert v \Vert}) $$
 If $u \cdot v > 0$ then $u$ and $v$ make an acute angle.
 
 If $u \cdot v < 0$ then $u$ and $v$ make an obtuse angle.
+
+Projections
+--------
+
+The projection of $u$ along $v$, or the component of $u$ parallel to $v$ is
+
+$$ proj_v u = \frac{u.v}{\Vert v \Vert^2}v $$
+
+$proj_v u$ is parallel to $v$.
+
+The remnant of u is:
+
+$$ w = u - proj_v u $$ and is orthogonal to $v$.
+
+Linear Combinations
+---------------
+
+Sums of scalar products of vectors.
+
+$$ u = c_1v_1 + ... + c_nv_n $$
+
+To determine if a vector is a linear combination of some set of vectors solve for the constants. 
+
+Span of a set of vectors
+-----------
+
+With a given set of vectors, how much of a vector space can we construct?
+
+$$ span\{v_1,...,v_n\} = \{c_1v_1,...,c_nv_n\} $$
+
+If $v_1,...,v_n$ span $V$ then every vector in $V$ can be expressed as a linear combination of $v_1,...,v_n$.
