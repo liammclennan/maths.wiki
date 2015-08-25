@@ -1,3 +1,3 @@
-[AnalyticGeometry](AnalyticGeometry)
+[Analytic Geometry](AnalyticGeometry.html)
 
-[Trigonometry](Trigonometry)
+[Trigonometry](Trigonometry.html)

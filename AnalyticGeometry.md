@@ -122,7 +122,7 @@ Drawing Graphs
 1. Determine sign in each interval between x intercepts and discontinuities.
 
 Point of Inflection
------
+-------
 
 The point at which the sign of the curvature changes ie. the point where the sign of the derivative changes. Think of it as the point when the direction of turning changes.
 

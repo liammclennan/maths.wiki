@@ -227,6 +227,25 @@ Cramer's Rules
 
 A variable $x_n$ in a system of linear equations with matrix of coefficients $A$ is the ratio of the determinant of the matrix formed by replacing the $n$th column of $A$ with the column of constants, to the determinant of $A$.
 
+Row Space
+----
+
+The row space of a $m x n$ matrix is the span of the row vectors $span\{v_1, ..., v_m\}$.
+
+The *basis* of a row space is the rows having a leading entry in a matrix in row-echelon form.
+
+Column Space
+----
+
+The column space of a $m x n$ matrix is the span of the column vectors $span\{u_1, ..., u_n\}$.
+
+Null Space
+-----
+
+The null space of a matrix $A \in M_{mn} (\mathbb{R})$ is the set of vectors that when multiplied by the matrix give the zero matrix:
+
+$$ Ax = 0 $$
+
 Eigenvalues and Eigenvectors
 =======
 
@@ -319,3 +338,30 @@ Other functions:
 
     Determinant(M);
     Transpose(M);
+
+TI Nspire
+======
+
+Matrix Augmentation:
+
+```
+augment(a,b)
+```
+
+Add multiples of rows:
+
+```
+mRowAdd(factor, matrix, source, target)
+```
+
+Swap rows:
+
+```
+rowSwap(matrix, source, target)
+```
+
+Multiply a row:
+
+```
+mrow(5, matrix, target)
+```

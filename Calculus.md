@@ -2,6 +2,8 @@
 
 [DifferentialCalculus](DifferentialCalculus.html)
 
+[Differential Equations](DifferentialEquations.html)
+
 [Functions](Functions.html)
 
 [IntegralCalculus](IntegralCalculus.html)

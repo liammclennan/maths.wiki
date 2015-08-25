@@ -45,7 +45,7 @@ $$ d(u,v) = ||u-v|| = \sqrt{({u_1}-{v_1})^2 + ... + ({u_n}-{v_n})^2} $$
 Unit vector
 -----------
 
-Vector of length $1$ ($||u|| = 1$).
+Vector of length $1$ ($\Vert u \Vert = 1$).
 
 To find a unit vector in the direction of $v$:
 
@@ -85,6 +85,12 @@ The cross product $u \: x \: v$ is orthogonal to both $u$ and $v$.
 
 Two vectors are parallel if their cross product is zero. $u x v = 0$.
 
+Alternative formula:
+
+$$ a \: x \: b = \Vert a \Vert \: \Vert b \Vert \: sin(\Theta) \: \hat{n} $$
+
+where $\theta$ is the angle between $a$ and $b$ and $\hat{n}$ is a unit vector perpendicular to the plane of $a$ and $b$.
+
 Geometric Vectors
 ------
 
@@ -109,24 +115,40 @@ Angles Between Vectors
 
 The angle ($\theta$) between the vectors $u$ and $v$ is:
 
+$$ cos \theta = \frac{u \cdot v}{\Vert u \Vert \Vert v \Vert} $$
+
 $$ \theta = cos^{-1}(\frac{u \cdot v}{\Vert u \Vert \Vert v \Vert}) $$
 
 If $u \cdot v > 0$ then $u$ and $v$ make an acute angle.
 
 If $u \cdot v < 0$ then $u$ and $v$ make an obtuse angle.
 
-Projections
+Vector Projection
 --------
 
 The projection of $u$ along $v$, or the component of $u$ parallel to $v$ is
 
-$$ proj_v u = \frac{u.v}{\Vert v \Vert^2}v $$
+$$ proj_v u = \frac{u \cdot v}{\Vert v \Vert^2}v $$
 
 $proj_v u$ is parallel to $v$.
 
 The remnant of u is:
 
 $$ w = u - proj_v u $$ and is orthogonal to $v$.
+
+Scalar projection
+----
+
+The length of the vector projection.
+
+$$ comp_v u = \frac{u \cdot v}{\Vert a \Vert} $$
+
+Area of Triangles
+--------
+
+$$ A = \frac{1}{2} \Vert PQ \Vert \Vert PR \Vert \: sin(\theta) $$
+
+$$ A = \frac{1}{2} \Vert PQ x PR \Vert $$
 
 Linear Combinations
 ---------------
@@ -135,7 +157,7 @@ Sums of scalar products of vectors.
 
 $$ u = c_1v_1 + ... + c_nv_n $$
 
-To determine if a vector is a linear combination of some set of vectors solve for the constants. 
+To determine if a vector is a linear combination of some set of vectors solve for the constants.
 
 Span of a set of vectors
 -----------
@@ -145,3 +167,26 @@ With a given set of vectors, how much of a vector space can we construct?
 $$ span\{v_1,...,v_n\} = \{c_1v_1,...,c_nv_n\} $$
 
 If $v_1,...,v_n$ span $V$ then every vector in $V$ can be expressed as a linear combination of $v_1,...,v_n$.
+
+Basis Vectors
+-----------
+
+Instead of specifying a vector as the line segment from the origin to a point, we can instead specify the vector as the sum of scalar multiples of non-coplanar unit vectors (the basis vectors). E.g.
+
+The vector $(3,7,10)$ is $3i + 7j + 10k$ if $i,j,k$ are unit vectors along the $x,y,z$ axis.
+
+Formally, a set of vectors are a basis of a vector space if they span the vector space and are linearly independent.
+
+If $V$ is an n-dimensional vector space then any set of n linearly independent vectors is a basis of $V$.
+
+### How to construct a basis of a vector space?
+
+For a vector space $V$:
+
+* Chose an arbitrary vector $v_1 \in V$.
+
+* If $\{ v_1 \}$ spans $V$ then it is a basis of $V$.
+
+* Else add another vector $v_2 \in V \notin span \{ v_1 \}$.
+
+* If $\{ v_1, v_2 \}$ spans $V$ then it is a basis of $V$. Else continue.

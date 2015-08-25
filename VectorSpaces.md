@@ -37,7 +37,9 @@ Finite Dimensional Vector Space
 ----
 
 If it is possible to span a vector space $V$ over $\mathbb{R}$ using a finite set of
-vectors, then we say $V$ is a *finite dimensional vector space*.
+vectors, then we say $V$ is a *finite dimensional vector space*. E.g. $R^3$ is an infinite vector space with a finite basis.
+
+$P_\infty$ is an infinite vector space with an infinite basis.
 
 Linear Independence
 ------
@@ -56,6 +58,11 @@ c_r \end{array} \right) = \left( \begin{array}{c}
 ... \\
 0 \end{array} \right) $$
 
-If the matrix $(v_1 ... v_r)$ (each vector is a row) has $det = 0$ then the vectors are linearly dependent. The matrix has infinite solutions, hence the linear dependence.
+If the matrix $(v_1 ... v_r)$ (each vector is a row) has $det = 0$ then the vectors are linearly dependent. The matrix has infinite solutions, hence the linear dependence. A single solution ($det \ne 0$) indicates a solution where all coefficients are 0, hence linearly independent.
 
 If there are more vectors than elements in the vectors then they are not linearly independent.
+
+Dimension
+-----
+
+The *dimension* of a vector space is the number of vectors in its basis.
