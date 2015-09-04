@@ -239,12 +239,38 @@ Column Space
 
 The column space of a $m x n$ matrix is the span of the column vectors $span\{u_1, ..., u_n\}$.
 
+The *basis* of a column space is found by transposing the matrix, reducing to row echelon form, pick the rows with a leading entry and write them as columns.
+
+or
+
+from row echelon form (of $A$) identify the pivot columns (those with zeros below and to the left) and select the corresponding columns from $A$.
+
 Null Space
 -----
 
 The null space of a matrix $A \in M_{mn} (\mathbb{R})$ is the set of vectors that when multiplied by the matrix give the zero matrix:
 
 $$ Ax = 0 $$
+
+Rank
+----
+
+The *rank* of a matrix ($rank(A), A \in M_{mn} (\mathbb{R})$) is the dimension of its row space or column space.
+
+The dimension of a matrices row space is always equal to the dimension of its column space.
+
+Rank is equal to the number of pivot columns of a matrix in row echelon form, or the number of dependent variables.
+
+Nullity
+-------
+
+The *nullity* of $A$ is the dimension of its *null space*. Equal to the number of free variables in a system of equations.
+
+### Rank-nullity Theorem
+
+For $A \in M_{mn} (\mathbb{R})$,
+
+$$ rank(A) + nullity(A) = n $$
 
 Eigenvalues and Eigenvectors
 =======

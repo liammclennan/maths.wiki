@@ -7,7 +7,11 @@ output:
 Linear Systems
 =====
 
+[Home](Home.html)
+
 [Matrices](Matrices.html)
+
+[Vectors](Vectors.html)
 
 Equations consisting of terms that are products. No radicals or exponents.
 

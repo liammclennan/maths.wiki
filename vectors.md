@@ -190,3 +190,18 @@ For a vector space $V$:
 * Else add another vector $v_2 \in V \notin span \{ v_1 \}$.
 
 * If $\{ v_1, v_2 \}$ spans $V$ then it is a basis of $V$. Else continue.
+
+Coordinate Vectors
+-----
+
+Express a vector of a vector space in terms of a different basis of the vector space. For basis $B = \{v_1,v_2,...,v_n\}$ and vector $u$:
+
+$$ u = c_1v_1 + c_2v_2 + ... + c_nv_n $$
+
+$$ \left( \begin{array}{c}
+c_1 \\
+c_2 \\
+... \\
+c_n \end{array} \right) $$
+
+is the coordinate vector of $u$ with respect to the basis $B$ ($[u]_B$).

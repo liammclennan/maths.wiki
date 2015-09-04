@@ -134,3 +134,68 @@ In maple
     plot([f,diff(f,x),diff(diff(f,x))],x = -2 .. 3, y = -5 .. 5, color = [red, blue, green])
 
 <img src="img/inflection.png"/>
+
+Three-dimensional Geometry
+=====
+
+### Symmetric equation of a line in 3d
+
+$$ \frac{x - x_1}{a} = \frac{y - y_1}{b} = \frac{z - z_1}{c} = t $$
+
+### Parametric equation of a line in 3d
+
+Rearranging the symmetric equation to:
+
+$$ x = x_1 + at $$
+$$ y = y_1 + bt $$
+$$ z = z_1 + ct $$
+
+### Vector equation of a line
+
+$$ R - R_1 = tl $$
+
+$R$ and $R_1$ are vectors from the origin to points on a line. $l = ai + bj + ck$ is a vector parallel to the line. $t$ is a scalar.
+
+This can be used to find the equation for a line from a point ($P_1$) and the direction of the line $l$.
+
+Finding the equation of a line from two points.
+----
+
+1. Take the difference of the vectors corresponding to the two points. This gives the vector connecting the points, which defines the direction of the line ($l$).
+
+1. This use the vector equation of the line with either point.
+
+Planes
+====
+
+Planes are specified by a point in the plane and a vector orthogonal to the plane (*normal vector*).
+
+Normal equation of a plane
+-------
+
+$$ Ax + By + Cz = D $$
+
+$A,B,C$ are the *direction numbers* of the normal to the plane (vector perpendicular to the plane).
+
+Perpendicular distance from origin
+----
+
+$$ d = \frac{|D|}{\sqrt{A^2 + B^2 + C^2}} $$
+
+Where $|D|$ is the absolute value of $D$. $A,B,C$ are the direction numbers of the normal to the plane. I.e. the normal vector is $n = Ai + Bj + Ck$.
+
+Vector Equation of a plane
+---------------
+
+$$ (R - R_1) \cdot n = 0 $$
+
+Level Curves
+----
+
+A level curve is a set of points on the xy plane for which the value
+$f(x,y)$, is constant. Try $f(x,y)=0, f(x,y)=1$ etc.
+
+Limits of functions of two variables
+-------------------
+
+Limits can be added, multiplied and divided. Try substitution first. If the limit is $\frac{0}{0}$ this is indeterminate, and other techniques are required.
