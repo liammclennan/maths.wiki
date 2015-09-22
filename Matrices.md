@@ -5,7 +5,7 @@ output:
 ---
 
 Matrices
-====
+========
 
 [Linear Systems](LinearSystems.html)
 [Vectors](vectors.html)
@@ -271,6 +271,70 @@ The *nullity* of $A$ is the dimension of its *null space*. Equal to the number o
 For $A \in M_{mn} (\mathbb{R})$,
 
 $$ rank(A) + nullity(A) = n $$
+
+Transformations
+======================
+
+Matrix transformations from $R^n$ to $R^m$
+------------
+
+**Matrix transformations** are a special case of $w = f(x)$ where $w$ is a vector in $R^m$ and $x$ is a vector in $R^n$. That is:
+
+$$ f : R^n -> R^m $$
+
+The possible values of $x$ are called the *domain*. All elements of the domain map to values in the *codomain*. These elements of the codomain are called the *range*. I.e.
+
+If we call the domain $1..10$ for the function $f(x) = 2x$ the codomain is $\mathbb{Z^+}$ (positive integers) and the range is $2..2..20$.
+
+For matrix transformations the domain and codomain are both vector spaces. The transformation function can be expressed as a matrix multiplication, i.e.:
+
+$$ w = f(x) $$
+
+is the same as:
+
+$$ w = Ax $$
+
+This **matrix transformation** can be written $T_A$ and called **multiplication by A**. $A$ is called the **standard matrix** for the transformation.
+
+Each row of $A$ defines the transformation of $x$ to a value from $w$. This is why $A$ has the same number of columns as $x$ has rows. The number of rows in $A$ defines the number of rows in $w$. E.g. a transformation $T:R^4 -> R^3$ requires a $3 x 4$ matrix.
+
+Linear Transformation
+----------------
+
+A transformation $T: V -> W$ (V and W are vector spaces) is called a **linear transformation** if, for all scalars $k$:
+
+* $T(ku) = kT(u)$ (homogenity property)
+* $T(u + v) = T(u) + T(v)$ (additivity property)
+
+Some additional properties:
+
+* $T(0) = 0$
+* $T(u - v) = T(u) - T(v)$ (this is really just the additivity property)
+
+Linear transformations $T: V -> V$ are called **linear operators**.
+
+Dilation and Contraction Operators
+------------
+
+Mappings with type $T: V-> V$ (linear operators) of the form $T(x) =  kx$ are called:
+
+* a **contraction** if $0 < k < 1$ with factor $k$
+* a **dilation** if $k > 1$ with factor $k$.
+
+The Evaluation Transformation
+-----------
+
+A transformation from a subspace of functions to a subspace of real number vectors. The type is $T: F(-\inf,\inf) -> R^n$.
+
+An evaluation transformation applies the function to a fixed set of $n$ values and produces a resulting vector. E.g.
+
+$f(x) = 2x$
+
+$T(f) = (f(1),f(2),f(3))$ for the fixed set of values 1,2,3.
+
+
+
+
 
 Eigenvalues and Eigenvectors
 =======

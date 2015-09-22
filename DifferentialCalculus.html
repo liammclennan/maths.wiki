@@ -209,9 +209,14 @@
   /*]]>*/
   </script>
   <script src="css/jquery.min.js"></script>
-  
+  <script>
+  $(function() {
+      $('body').append('<a href="#" class="back-to-top">Back to Top</a>');
+  });
+  </script>
   <script>
   (function () {
+  
       var lastRefresh = new Date();
       setInterval(function () {
           $.getJSON('http://localhost:1337', function (data) {
@@ -241,9 +246,22 @@
 <li><a href="#point-of-inflection">Point of Inflection</a></li>
 <li><a href="#newtons-method">Newton's Method</a></li>
 </ul></li>
+<li><a href="#partial-derivatives">Partial Derivatives</a><ul>
+<li><a href="#linear-approximation-of-a-binary-function">Linear Approximation of a Binary function</a></li>
+<li><a href="#the-gradient-vector-of-binary-functions">The Gradient Vector (of binary functions)</a><ul>
+<li><a href="#find-the-gradient-vector-in-terms-of-i-and-j-at-point-abfab">Find the gradient vector in terms of <span class="LaTeX">$i$</span> and <span class="LaTeX">$j$</span> at point <span class="LaTeX">$(a,b,f(a,b))$</span></a></li>
+<li><a href="#find-the-gradient-vector-in-terms-of-vector-u-at-point-abfab">Find the gradient vector in terms of vector <span class="LaTeX">$u$</span> at point <span class="LaTeX">$(a,b,f(a,b))$</span></a></li>
+</ul></li>
+</ul></li>
+<li><a href="#maximum-and-minimum-of-a-function-of-two-variables">Maximum and Minimum of a Function of Two Variables</a><ul>
+<li><a href="#to-find-minimum-and-maximum-points">To find minimum and maximum points</a></li>
+<li><a href="#the-2nd-derivative-test">The 2nd Derivative Test</a></li>
+<li><a href="#the-method-of-lagrange-multipliers">The method of Lagrange multipliers</a></li>
+</ul></li>
 </ul>
 </div>
 <p><a href="Calculus.html">Calculus</a></p>
+<p><a href="DifferentialEquations.html">Differential Equations</a></p>
 <h1 id="differential-calculus">Differential Calculus</h1>
 <p>The derivative is the instantaneous rate of change of a function at a point. Also, the slope of the line tangent to that point.</p>
 <p>The derivative (at a point) is the limit of <code>Δy/Δx</code> as the range <code>Δx</code> becomes arbitrarily small.</p>
@@ -275,9 +293,7 @@ A>>> $$ (uv)' = uv' + u'v $$ <<<
 </script>
 <h3 id="quotient-rule">Quotient Rule</h3>
 <p><img src="http://latex.codecogs.com/gif.latex?%28%5Cfrac%7Bu%7D%7Bv%7D%29%27%20%3D%20%5Cfrac%7Bvu%27%20-%20v%27u%7D%7Bv%5E2%7D"/></p>
-<blockquote>
-<p>()' = </p>
-</blockquote>
+<p><span class="LaTeX">$$ \bigg(\frac{u}{v}\bigg)&#39; = \frac{vu&#39; - v&#39;u}{v^2} $$</span></p>
 <p>Note:</p>
 <ul>
 <li>the function <code>u</code> is differentiated first in the subtraction in the dividend.</li>
@@ -346,5 +362,56 @@ A>>> A point of inflection is defined as a point where the concavity changes. Th
 Q>>> if $$x_0$$ is a guess for a root of the function `f`, Newton's method suggests that a better guess is...  <<<
 A>>> $$x_1 = x_0 - \frac{f(x_0)}{f'(x_0)}$$ <<<
 </script>
+<h1 id="partial-derivatives">Partial Derivatives</h1>
+<p>A function <span class="LaTeX">$f(x,y)$</span> has a partial derivative <span class="LaTeX">$f_x$</span> that gives the rate of change of the function with respect to <span class="LaTeX">$x$</span>, and a partial derivative <span class="LaTeX">$f_y$</span> that gives the rate of change of the function with respect to <span class="LaTeX">$y$</span>. As for the derivative of a unary function partial derivatives are defined as limits:</p>
+<p><span class="LaTeX">$$ f_x(x,y) = \lim_{h-&gt;0} \frac{f(x+h,y)-f(x,y)}{h} $$</span></p>
+<p><span class="LaTeX">$$ f_y(x,y) = \lim_{h-&gt;0} \frac{f(x,y+h)-f(x,y)}{h} $$</span></p>
+<p>To find partial derivatives differentiate with respect to a dependent variable, treating the other dependent variable as a constant.</p>
+<h2 id="linear-approximation-of-a-binary-function">Linear Approximation of a Binary function</h2>
+<p>Linear approximation uses the derivative (or partial derivatives) to approximate a value for the function. See <a href="#linear-approximation">linear approximation</a>.</p>
+<p>The linear approximation for a binary function is the starting point, plus each partial derivative, times a delta. For a function <span class="LaTeX">$z = f(x,y)$</span> at the point <span class="LaTeX">$(a,b,f(a,b))$</span> the <span class="LaTeX">$x$</span> delta is <span class="LaTeX">$x-a$</span> and the <span class="LaTeX">$y$</span> delta is <span class="LaTeX">$y-b$</span>:</p>
+<p><span class="LaTeX">$$ L(x,y) = f(a,b) + f_x(a,b)(x-a) + f_y(a,b)(y-b) $$</span></p>
+<p>Geometrically, <em>this is the equation of the tangent plane</em> to the surface <span class="LaTeX">$z = f(x,y)$</span> at <span class="LaTeX">$(a,b,f(a,b))$</span>.</p>
+<h2 id="the-gradient-vector-of-binary-functions">The Gradient Vector (of binary functions)</h2>
+<p>Partial derivatives give the rate of change relative to change of a single variable. A <strong>directional derivative</strong> gives the rate of change relative to a vector. In particular, the rate of change in the direction of some unit vector at a point. The directional derivative of <span class="LaTeX">$f$</span> at <span class="LaTeX">$(x_0, y_0)$</span>, in the direction of <span class="LaTeX">$u = &lt;a,b&gt;$</span> is:</p>
+<p><span class="LaTeX">$$ D_u f(x_0,y_0) = lim_{h-&gt;0} \frac{f(x_0 + ha, y_0 + hb) - f(x_0,y_0)}{h} $$</span></p>
+<p>If <span class="LaTeX">$u = i = &lt;1,0&gt;$</span> then <span class="LaTeX">$D_if = f_x$</span> and if <span class="LaTeX">$u = j = &lt;0,1&gt;$</span> then <span class="LaTeX">$D_jf = f_y$</span>, that is the partial derivatives of <span class="LaTeX">$f$</span> with respect to <span class="LaTeX">$x$</span> and <span class="LaTeX">$y$</span> are just special cases of the directional derivative.</p>
+<h3 id="find-the-gradient-vector-in-terms-of-i-and-j-at-point-abfab">Find the gradient vector in terms of <span class="LaTeX">$i$</span> and <span class="LaTeX">$j$</span> at point <span class="LaTeX">$(a,b,f(a,b))$</span></h3>
+<p><span class="LaTeX">$$ D_{i+j} f(a,b) = (f_x (a))i + (f_y (b))j $$</span></p>
+<h3 id="find-the-gradient-vector-in-terms-of-vector-u-at-point-abfab">Find the gradient vector in terms of vector <span class="LaTeX">$u$</span> at point <span class="LaTeX">$(a,b,f(a,b))$</span></h3>
+<p><span class="LaTeX">$$ D_u f(a,b) = u \cdot (f_x (a))i + (f_y (b))j $$</span></p>
+<h1 id="maximum-and-minimum-of-a-function-of-two-variables">Maximum and Minimum of a Function of Two Variables</h1>
+<p><img src="img/3dmaxmin.png" alt="3d max min"/></p>
+<p>A point <span class="LaTeX">$(p,q,f(p,q))$</span> is called a local minimum (or maximum) whenever the value <span class="LaTeX">$f(p,q)$</span> is smaller (or greater) than the value of the function at nearby points.</p>
+<p>For <span class="LaTeX">$(p,q,f(p,q))$</span> to be a local minimum or maximum value:</p>
+<p><span class="LaTeX">$$ f_x(p,q) = 0 $$</span></p>
+<p>and</p>
+<p><span class="LaTeX">$$ f_y(p,q) = 0 $$</span></p>
+<p>This is a <em>necessary but not sufficient</em> condition. See <a href="DifferentialCalculus.html#partial-derivatives">partial derivatives</a>.</p>
+<p>Maple can <a href="maple.html#plot-a-function-in-3d">plot functions of 2 variables in 3 dimensions</a>.</p>
+<p><img src="img/3d.png" alt="3d"/></p>
+<p>Points where <span class="LaTeX">$f_x = 0$</span> and <span class="LaTeX">$f_y=0$</span>, together with points where <span class="LaTeX">$f_x$</span> and <span class="LaTeX">$f_y$</span> don't exist are called <strong>critical points</strong>.</p>
+<h3 id="to-find-minimum-and-maximum-points">To find minimum and maximum points</h3>
+<ol style="list-style-type: decimal">
+<li><p>Find critical points.</p></li>
+<li><p>Check how the function behaves at critical points.</p></li>
+</ol>
+<h2 id="the-2nd-derivative-test">The 2nd Derivative Test</h2>
+<p>For a stationary point <span class="LaTeX">$(a,b)$</span> and a function <span class="LaTeX">$f$</span> with continuous first and second order partial derivatives near <span class="LaTeX">$(a,b)$</span>:</p>
+<p><span class="LaTeX">$$ \Delta = f_{xx}(a,b)f_{yy}(a,b) - [f_{xy}(a,b)]^2 $$</span></p>
+<p><span class="LaTeX">$\Delta$</span> is pronounced delta and called the <strong>discriminant</strong>.</p>
+<p><span class="LaTeX">$f$</span> has a <strong>local minimum</strong> at <span class="LaTeX">$(a,b)$</span> when <span class="LaTeX">$\Delta &gt; 0$</span> and <span class="LaTeX">$f_{xx}(a,b) &gt; 0$</span>.</p>
+<p><span class="LaTeX">$f$</span> has a <strong>local maximum</strong> at <span class="LaTeX">$(a,b)$</span> when <span class="LaTeX">$\Delta &gt; 0$</span> and <span class="LaTeX">$f_{xx}(a,b) &lt; 0$</span>.</p>
+<p><span class="LaTeX">$f$</span> has a <strong>saddle point</strong> at <span class="LaTeX">$(a,b)$</span> when <span class="LaTeX">$\Delta &lt; 0$</span>.</p>
+<p>If <span class="LaTeX">$\Delta = 0$</span> then the test fails and tells us nothing.</p>
+<h2 id="the-method-of-lagrange-multipliers">The method of Lagrange multipliers</h2>
+<p>This method is used to find the maximum or minimum values of <span class="LaTeX">$f(x,y)$</span>, when the values of x and y must satisfy a constraint <span class="LaTeX">$\Phi(x,y) = 0$</span>.</p>
+<p>Form the Lagrange function:</p>
+<p><span class="LaTeX">$$ L(x,y,\lambda) = f(x,y) - \lambda\Phi(x,y) $$</span></p>
+<p>Differentiate with respect to each variable and solve for zero.</p>
+<p><span class="LaTeX">$$ \frac{dL}{dx} = 0 = \frac{df}{dx} - \lambda\frac{d\Phi}{dx} $$</span></p>
+<p><span class="LaTeX">$$ \frac{dL}{dy} = 0 = \frac{df}{dy} - \lambda\frac{d\Phi}{dy} $$</span></p>
+<p><span class="LaTeX">$$ \frac{dL}{d\lambda} = 0 = \Phi(x,y) $$</span></p>
+<p>Solve simultaneously for <span class="LaTeX">$x,y,\lambda$</span>. The extrema occur at <span class="LaTeX">$(x,y,f(x,y))$</span>.</p>
 </body>
 </html>

@@ -33,7 +33,7 @@ Determined by pythagora's theorem.
 
 $$ ||u|| = \sqrt{{u_1}^2 + {u_2}^2 + ... + {u_n}^2} $$
 
-Observation: $||u|| = u . u$
+Observation: $||u|| = \sqrt{u . u}$
 
 Distance between vectors
 --------
@@ -190,6 +190,17 @@ For a vector space $V$:
 * Else add another vector $v_2 \in V \notin span \{ v_1 \}$.
 
 * If $\{ v_1, v_2 \}$ spans $V$ then it is a basis of $V$. Else continue.
+
+### Determining if a set of vectors are a basis of a vector space
+
+To be a basis of a vector space the vectors must:
+
+* be linearly independent
+* span the vector space
+
+1. Determine if the vectors are **linearly independent**. If they are linearly independent then $0 = c_1v_1 + c_2v_2 + ... c_nv_n$. Represent as a system of linear equations. We know that there will be a least a trivial solution (zeros). Therefore, if the matrix of coefficients has a non-zero determinant we know there is a unique solution, which must be the trivial solution, therefore the vectors are linearly independent.
+
+1. Determine if the vectors span the vector space. If they do then any vector in the space ($u$) can be formed as a linear combination of the set: $u = c_1v_1 + c_2v_2 + ... + c_nv_n$. Express as a matrix, with the elements of $u$ ($u_1,...,u_n$) as the column of constants, and solve for the constants. If the matrix has a non-zero determinant (is solvable) then we have shown that the set of vectors span the vector space.
 
 Coordinate Vectors
 -----

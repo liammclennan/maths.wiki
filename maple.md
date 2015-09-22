@@ -69,7 +69,7 @@ A>>> `diff(x^2, x$2)` <<<
 Plotting Functions
 ---
 
-Use `plot`.
+### Plot a function in 2d
 
     plot(x->x^2)
     plot([f(x), g(x)], x = -2 .. 2, y = 0 .. 30, color = [green, red])
@@ -80,10 +80,27 @@ Anonymous functions can be plotted, but they have to be applied to be able to sp
 
     plot([(x->x^2)(x),(x->(x-1)^2)(x)], x=-2..2)
 
+### Plot a function in 3d
+
+    with(plots)
+    plot3d((x,y)->x^2 + y^2)
+
+<img src="img/3d.png" alt="3d"/>
+
 ### Plotting Implicit Functions
 
     with(plots, implicitplot)
     implicitplot(x^2 + y^2 = 1, x = -5 .. 5, y = -5 .. 5)
+
+### Implicit plot in 3d
+
+    with(plots)
+    implicitplot3d(x^2+y^2+z^2 = 5, x = -5 .. 5, y = -5 .. 5, z = -5 .. 5, style = surface, color = "Niagara Azure")
+
+### Contour Plot
+
+    with(plots);
+    contourplot(y^2-x^2,x=-3..3,y=-3..3);
 
 Taking Limits
 ----
