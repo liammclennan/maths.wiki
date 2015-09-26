@@ -1,7 +1,7 @@
 [Calculus](Calculus.html)
 
 Integral Calculus
-====
+=========
 
 [Integration Applications](IntegrationApplications)
 

@@ -8,6 +8,7 @@ Matrices
 ========
 
 [Linear Systems](LinearSystems.html)
+
 [Vectors](vectors.html)
 
 Transpose
@@ -332,9 +333,59 @@ $f(x) = 2x$
 
 $T(f) = (f(1),f(2),f(3))$ for the fixed set of values 1,2,3.
 
+Transformation as Linear Combination
+------------
 
+For a finite dimensional domain vector space $V$ a transformation can be expressed as a linear combination of transformations of the basis vectors ($v1,v2,...,n$):
 
+$$ T(v) = c_1T(v_1) + c_2T(v_2) + ... + c_nT(v_n) $$
 
+Kernel and Range of a Linear Transformation
+----------------
+
+The **kernel** of a linear transformation ($T: V -> W$) is the subset of the domain that transforms to 0. I.e.
+
+$$ ker(T) = \{v \in V | T(v) = 0\} $$
+
+The **range** of a linear transformation is the subset of the codomain that is mapped to.
+
+$$ range(T) = \{ w \in W | w = T(v) \forall v \in V \} $$
+
+$dim(ker(T)) + dim(range(T)) = n$ where $n$ is the dimension of vector space $V$.
+
+Inverse Linear Transformations
+---------------------------
+
+One-to-one (injective) transformations
+----------
+
+A **one-to-one (injective)** function (or linear transformation) in one in which each element (vector) of the range is the image of a unique element (vector) of the domain. As a two-dimensional graph this corresponds to a line that cannot be crossed more than once by any horizontal line. A one-to-one transformation allows an **inverse of T ($T^{-1}$)** that maps the element of the range back to an element of the domain. 
+
+$$ T: V \rightarrow W $$
+
+$$ T^{-1}(T(v)) = T^{-1}(w) = v $$
+
+$$ T^{-1}: range(T) \rightarrow V $$
+
+$T^{-1}$ is a linear transformation.
+
+If $T: V \rightarrow V$ is a linear transformation of a finite dimensional vector space $V$, then:
+
+* $T$ is one-to-one
+* $ker(T) = {0}$
+* $range(T) = V$
+
+Onto (surjective) linear transformations
+---------------------   
+
+Suppose $T: V \rightarrow W$ is a linear transformation, $T$ is *surjective* if $\forall \ w \in W \ \exists \ v \in V$ such that $w = T(v)$. Geometrically, this is a line that takes all y values (e.g. $y=x$)
+
+Invertible (bijective) linear transformations and isomorphisms
+-----------------
+
+Invertible (bijective) linear transformations are both *injective* and *surjective*. If $T:U \rightarrow V$ is bijective then $dim(U) = dim(V)$. 
+
+An **isomorphism** between finite dimensional vector spaces V and W is a bijective linear transformation T : V → W. We say that V and W are isomorphic.
 
 Eigenvalues and Eigenvectors
 =======
