@@ -347,11 +347,19 @@ The **kernel** of a linear transformation ($T: V -> W$) is the subset of the dom
 
 $$ ker(T) = \{v \in V | T(v) = 0\} $$
 
+For a transformation defined by matrix multiplication the kernel is the [nullspace](matrices.html#null-space) of the matrix. 
+
+$$ T(u) = \left( \begin{array}{c}
+a & b \\
+c & d \end{array} \right) u $$
+
 The **range** of a linear transformation is the subset of the codomain that is mapped to.
 
 $$ range(T) = \{ w \in W | w = T(v) \forall v \in V \} $$
 
 $dim(ker(T)) + dim(range(T)) = n$ where $n$ is the dimension of vector space $V$.
+
+For transformations defined by matrix multiplication the range is the *column space* of the matrix. 
 
 Inverse Linear Transformations
 ---------------------------

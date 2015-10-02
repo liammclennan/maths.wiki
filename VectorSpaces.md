@@ -67,6 +67,90 @@ Dimension
 
 The *dimension* of a vector space is the number of vectors in its basis.
 
+Basis Vectors
+======
+
+Instead of specifying a vector as the line segment from the origin to a point, we can instead specify the vector as the sum of scalar multiples of non-coplanar unit vectors (the basis vectors). E.g.
+
+The vector $(3,7,10)$ is $3i + 7j + 10k$ if $i,j,k$ are unit vectors along the $x,y,z$ axis.
+
+Formally, a set of vectors are a basis of a vector space if they span the vector space and are linearly independent.
+
+If $V$ is an n-dimensional vector space then any set of n linearly independent vectors is a basis of $V$.
+
+### How to construct a basis of a vector space?
+
+For a vector space $V$:
+
+* Chose an arbitrary vector $v_1 \in V$.
+
+* If $\{ v_1 \}$ spans $V$ then it is a basis of $V$.
+
+* Else add another vector $v_2 \in V \notin span \{ v_1 \}$.
+
+* If $\{ v_1, v_2 \}$ spans $V$ then it is a basis of $V$. Else continue.
+
+### Determining if a set of vectors are a basis of a vector space
+
+To be a basis of a vector space the vectors must:
+
+* be linearly independent
+* span the vector space
+
+1. Determine if the vectors are **linearly independent**. If they are linearly independent then $0 = c_1v_1 + c_2v_2 + ... c_nv_n$. Represent as a system of linear equations. We know that there will be a least a trivial solution (zeros). Therefore, if the matrix of coefficients has a non-zero determinant we know there is a unique solution, which must be the trivial solution, therefore the vectors are linearly independent.
+
+1. Determine if the vectors span the vector space. If they do then any vector in the space ($u$) can be formed as a linear combination of the set: $u = c_1v_1 + c_2v_2 + ... + c_nv_n$. Express as a matrix, with the elements of $u$ ($u_1,...,u_n$) as the column of constants, and solve for the constants. If the matrix has a non-zero determinant (is solvable) then we have shown that the set of vectors span the vector space.
+
+Coordinate Vectors
+-----
+
+Express a vector of a vector space in terms of a different basis of the vector space. For basis $B = \{v_1,v_2,...,v_n\}$ and vector $u$:
+
+$$ u = c_1v_1 + c_2v_2 + ... + c_nv_n $$
+
+$$ \left( \begin{array}{c}
+c_1 \\
+c_2 \\
+... \\
+c_n \end{array} \right) $$
+
+is the coordinate vector of $u$ with respect to the basis $B$ ($[u]_B$).
+
+Change of Basis
+--------
+
+> The columns of the transition matrix from an old basis to a new basis are the coordinate vectors of the
+old basis relative to the new basis.
+
+That is:
+
+* Express the old basis vectors in terms of the new basis vectors.
+
+Let the old basis ($B$) vectors be $i = (1,0), j = (0,1)$ and the new basis ($B'$) vectors $i' = (1,1), j' = (2,1)$. The relationship between them is:
+
+$$ i' = i + j $$
+$$ j' = 2i + j $$
+
+* Express as vectors:
+
+$$ [i']_B = \left( \begin{array}{c}
+1 \\
+1 \end{array} \right) $$
+
+$$ [j']_B = \left( \begin{array}{c}
+2 \\
+1 \end{array} \right) $$
+
+* Form the transition matric from the columns:
+
+$$ P_{B' \to B} = \left( \begin{array}{cc}
+1 & 2 \\
+1 & 1 \end{array} \right) $$
+
+* Now the transition matrix is:
+
+$$ [u]_B = P_{B' \to B} \: [u]_{B'} $$
+
 Inner products
 ========
 

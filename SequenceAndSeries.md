@@ -44,5 +44,104 @@ $$ \lim_{n \to \infty} a_n \ne 0 $$
 
 or this limit does not exist then the series **diverges**. 
 
+Geometric Series
+=======
 
+Each term after the first term is a fixed multiple of the term before it.
 
+$a_{n+1} = ra_n$ for all $n > 0$
+
+Where $r$ is called the **common ratio**.
+
+Standard form of an infinite geometric series
+--------
+
+$$ \sum_{n=1}^\infty ar^{n-1} = a + ar + ar^2 + ... $$
+
+### Sum of the first n terms of a geometric series
+
+$$ S_n = \frac{a(1-r^n)}{1-r} $$
+
+### Sum to infinity of a geometric series:
+
+A geometric series will only converge provided $|r| < 1$ . In this case:
+
+$$ S_\infty = \frac{a}{1-r} $$
+
+Convergence
+=====
+
+Test 2 - Reference Series 
+----
+
+### Harmonic Series (diverges)
+
+$$ \sum_{n=1}^\infty \frac{1}{n} = 1 + \frac{1}{2} + \frac{1}{3} + ...  $$
+
+### p Series (converges $\forall p > 1$)
+
+$$ \sum_{n=1}^\infty \frac{1}{n^p} $$ 
+
+Alternating Series
+--------
+
+For **strictly alternating series** satisfying [test 1](sequenceandseries.html#test-1-the-nth-term-test) is sufficient to show convergence. A strictly alternating series is:
+
+$$ \sum_{n=1}^\infty (-1)^{n+1}a_n $$
+
+### Test 3 - Alternating Series
+
+If $a_n > a_{n+1} > 0$ for all terms and test 1 is satisfied, i.e.
+
+$$ \lim_{n \to \infty} a_n = 0 $$
+
+then the alternating series converges. A strictly alternating series converges if the absolute value of the terms approaches (has a limit of) 0. 
+
+### Alternating series - error estimate
+
+For a convergent alternating series the error in truncating this series after n terms is less than the absolute value of the first term neglected.
+
+$$ |R_n| < |a_{n+1}| $$
+
+Series of positive terms
+======================
+
+For a series of strictly positive terms satisfying [test 1](#test-1-the-nth-term-test) (that the nth terms goes to zero as $n \to \infty$) is necessary but not sufficient to show that the series converges. Having shown that test 1 is satisfied proceed with the following tests in order:
+
+* ratio test
+* integral test
+* comparison test
+
+Any one of these may show that the series converges. 
+
+### Test 4 - the ratio test
+
+Find the limit of the ratio between successive terms:
+
+$$ p = \lim_{n \to \infty} |\frac{a_{n+1}}{a_n}| $$
+
+The series
+
+* converges absolutely if $p<1$
+* diverges if $p>1$
+
+If $p=1$ then the test is inconclusive.
+
+### Test 5: The integral test
+
+If the terms of a series are given by a function, such that $a_n = f(n)$, for all $n \ge 1$, then the series and the improper integral both converge or diverge together.
+
+$$ \sum_{n=1}^\infty a_n $$ 
+
+and 
+
+$$\int_1^\infty f(x) dx$$ 
+
+### Test 6 - comparison test
+
+Given two series $a$ and $b$:
+
+* $a$ converges if $b$ converges and $a_n \le b_n$
+* $a$ diverges if $b$ diverges and $a_n \ge b_n$
+
+$\forall n$
