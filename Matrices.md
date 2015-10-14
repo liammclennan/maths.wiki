@@ -349,6 +349,8 @@ $$ ker(T) = \{v \in V | T(v) = 0\} $$
 
 For a transformation defined by matrix multiplication the kernel is the [nullspace](matrices.html#null-space) of the matrix. 
 
+The dimension of the kernel/nullspace is called its **[nullity](#nullity)**. 
+
 $$ T(u) = \left( \begin{array}{c}
 a & b \\
 c & d \end{array} \right) u $$
@@ -360,6 +362,8 @@ $$ range(T) = \{ w \in W | w = T(v) \forall v \in V \} $$
 $dim(ker(T)) + dim(range(T)) = n$ where $n$ is the dimension of vector space $V$.
 
 For transformations defined by matrix multiplication the range is the *column space* of the matrix. 
+
+The dimension of the range/column space is called its **[rank](#rank)**.
 
 Inverse Linear Transformations
 ---------------------------
@@ -402,9 +406,13 @@ An **Eigenvalue** $\lambda$ is a scalar such that there is a non zero solution $
 
 $$ Av = \lambda v$$
 
+> The sum of the top-left to bottom-right diagonal equals the sum of the Eigenvalues (this is called the **trace**).
+
 An **Eigenvector** $v$ is a non-zero solution (given $\lambda$) to the equation:
 
 $$ Av = \lambda v$$
+
+Equivelently, an Eigenvector $v$ of matrix $A$, when multiplied by $A$, gives a vector that is a scalar multiple of $v$.
 
 The set of all solutions to this equation is called the $\lambda$-eigenspace. I.e. the set of vectors which produce the same value when multiplied by $A$ and $\lambda$ (some Eigenvalue).
 
@@ -431,7 +439,9 @@ $$ Av = \lambda v = (A - \lambdaI)v = 0 $$
 
 (0 is the zero matrix)
 
-$\lambda$ is an Eigenvalue if there is more than one solution, therefore if the determinant is 0. Hence the Eigenvalues of a matrix are the solutions of:
+For there to be a non-zero $v$ then $A-\lambdaI$ must not be invertible, therefore the determinant must be 0.  
+
+Hence the Eigenvalues of a matrix are the solutions of:
 
 $$ det(A - \lambdaI) = 0 $$
 
@@ -445,6 +455,53 @@ Once you have an Eigenvalue ($\lambda$) calculate the Eigenvectors for each Eige
 The λ-eigenspace of a matrix A are the solutions v to the linear system:
 
 $$ (A - \lambdaI)v = 0 $$
+
+Diagonalisation
+=====
+
+A matrix $A \in M_n (\mathbb{R})$ is *diagonalizable* if there exists an invertible matrix $P$ and a diagonal matrix $D$, such that 
+
+$$ D = P^{-1}AP $$
+
+> To be diagonalizable a $M_n$ matrix must have $n$ linearly independent Eigenvectors. 
+
+**To find $P$ and $D$:**
+
+Calculate the Eigenvalues and Eigenvectors of $A$ and form a matrix ($D$) with the Eigenvalues on the diagonal:
+
+$$ D = \left( \begin{array}{ccc}
+\lambda_1 & 0 & 0 \\
+0 & \lambda_2 & 0 \\
+0 & 0 & \lambda_3 \end{array} \right) $$
+
+For the matrix $P$ with the Eigenvectors as columns, in the same order as their corresponding Eigenvalues. 
+
+Calculating $A^k$
+-----------
+
+$$ A^k = (PDP^{-1})^k $$
+$$ A^k = P D^{k} P^{-1} $$
+
+and 
+
+$$ D^{-1} = \left( \begin{array}{ccc}
+\lambda_1^k & 0 & 0 \\
+0 & \lambda_2^k & 0 \\
+0 & 0 & \lambda_3^k \end{array} \right) $$
+
+Changing Base of a Linear Transformation
+===========
+
+A linear transformation may be easier in some bases than others. In particular we may look for a base that makes the matrix of the transformation triangular or diagonal. 
+
+> Suppose $T: V \to V$ is a linear transformation on a finite dimensional vector space, with bases $B_1$ and $B_2$. $A_1$ and $A_2$ are the matrices of $T$ with respect to $B_1$ and $B_2$ (this means that using $A_2$ gives $A_2 v = [T(v)]_{B2}$. Then:
+
+$$ P^{-1}A_1 P = A_2 \: and \: A_1 = P A_2 P^{-1} $$
+
+Where $P = ([v_1]_{B1} ... [v_n]_{B1})$ is the transition matrix from $B2$ to $B1$, and $B2 = \{v_1, ..., v_n\}$.
+
+Computing
+======
 
 Maple
 ----

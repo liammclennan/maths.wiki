@@ -13,11 +13,19 @@
 [Radicals](Radicals)
 
 Rules
-----
+====
 
 Exponent distribution. Allowed due to commutativity of multiplication.
 
-    `(x^y)^z = (x^y)(x^y)... = x^(y*z) `
+$$ (x^y)^z = (x^y)(x^y)... = x^(y*z) $$
+
+Binomial Expansion
+===========
+
+Technique for expanding expressions of the form $(a+b)^n$. 
+
+$$ (a+b)^n = \sum_{k=0}^n {n \choose k} a^{n-k}b^k $$
+
 
 <script>
 Q>>> Exponent distribution. $$ (x^y)^z = ? $$ <<<

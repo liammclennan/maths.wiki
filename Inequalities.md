@@ -1,3 +1,4 @@
+
 * Can add anything to both sides
 * Can multiply both sides by a positive number
 * Can multiply both sides by a negative number, but must reverse the sign
