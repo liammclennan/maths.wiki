@@ -123,7 +123,7 @@ If $u \cdot v > 0$ then $u$ and $v$ make an acute angle.
 
 If $u \cdot v < 0$ then $u$ and $v$ make an obtuse angle.
 
-Vector Projection
+Vector Projection (orthogonal projection)
 --------
 
 The projection of $u$ along $v$, or the component of $u$ parallel to $v$ is
@@ -141,7 +141,7 @@ Scalar projection
 
 The length of the vector projection.
 
-$$ comp_v u = \frac{u \cdot v}{\Vert a \Vert} $$
+$$ comp_v u = \frac{u \cdot v}{\Vert v \Vert} $$
 
 Area of Triangles
 --------

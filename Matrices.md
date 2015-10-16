@@ -474,7 +474,9 @@ $$ D = \left( \begin{array}{ccc}
 0 & \lambda_2 & 0 \\
 0 & 0 & \lambda_3 \end{array} \right) $$
 
-For the matrix $P$ with the Eigenvectors as columns, in the same order as their corresponding Eigenvalues. 
+For the matrix $P$ place the Eigenvectors as columns, in the same order as their corresponding Eigenvalues. 
+
+The matrix $A^2$ has the same Eigenvectors as $A$, but the Eigenvalues are squared ($\lambda^2$).
 
 Calculating $A^k$
 -----------
@@ -484,7 +486,7 @@ $$ A^k = P D^{k} P^{-1} $$
 
 and 
 
-$$ D^{-1} = \left( \begin{array}{ccc}
+$$ D^{k} = \left( \begin{array}{ccc}
 \lambda_1^k & 0 & 0 \\
 0 & \lambda_2^k & 0 \\
 0 & 0 & \lambda_3^k \end{array} \right) $$
