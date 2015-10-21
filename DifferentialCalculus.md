@@ -197,11 +197,11 @@ If $u = i = <1,0>$ then $D_if = f_x$ and if $u = j = <0,1>$ then $D_jf = f_y$, t
 
 ### Find the gradient vector in terms of $i$ and $j$ at point $(a,b,f(a,b))$
 
-$$ D_{i+j} f(a,b) = (f_x (a))i + (f_y (b))j $$
+$$ D_{i+j} f(a,b) = (f_x (a,b))i + (f_y (a,b))j $$
 
 ### Find the gradient vector in terms of vector $u$ at point $(a,b,f(a,b))$
 
-$$ D_u f(a,b) = u \cdot (f_x (a))i + (f_y (b))j $$
+$$ D_u f(a,b) = u \cdot (f_x (a,b))i + (f_y (a,b))j $$
 
 Maximum and Minimum of a Function of Two Variables
 ========

@@ -3,7 +3,7 @@ Differential Equations
 
 Equation containing an unknown function and one or more of its derivatives. E.g.
 
-$$ \frac{dy}{dx} = 3x^2 $$
+$$ \frac{dy}{dx} = 2y $$
 
 $y$ is the unknown function.
 
@@ -176,5 +176,9 @@ Where $r$ is the interest rate (for 5% loan the rate is 0.05). I.e. the rate of 
 If there are other regular changes to the balance (debits or credits) then the rate of change of the balance is the difference between the change due to interest and the change due to other scheduled transfers:
 
 $$ \frac{dA}{dt} = rA - S $$
+
+solves to
+
+$$ A(t) = \frac{e^{r(t+c)} + S}{r} $$
 
 Where $S$ is a regular debit or credit.
